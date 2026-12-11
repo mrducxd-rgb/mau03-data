@@ -1,0 +1,700 @@
+[
+  {
+    "word": "[Ac]cident",
+    "phonetic": "/ˈæk.sɪ.dənt/",
+    "pos": "(n.)",
+    "meaning": "tai nạn",
+    "subItems": [
+      {
+        "word": "Traffic [ac][c]ident",
+        "phonetic": "/ˈtræf.ɪk ˌæk.sɪ.dənt/",
+        "pos": "(n. phr.)",
+        "meaning": "tai nạn giao thông"
+      }
+    ]
+  },
+  {
+    "word": "According to",
+    "phonetic": "/əˈkɔː.dɪŋ tə/",
+    "pos": "(prep. phr.)",
+    "meaning": "theo, dựa theo",
+    "subItems": []
+  },
+  {
+    "word": "Across",
+    "phonetic": "/əˈkrɒs/",
+    "pos": "(prep./adv.)",
+    "meaning": "ngang qua, băng qua",
+    "subItems": [
+      {
+        "word": "Go [a]cross",
+        "phonetic": "/ɡəʊ əˈkrɒs/",
+        "pos": "(v. phr.)",
+        "meaning": "đi băng qua"
+      }
+    ]
+  },
+  {
+    "word": "[Af]fect",
+    "phonetic": "/əˈfekt/",
+    "pos": "(v.)",
+    "meaning": "ảnh hưởng, tác động đến",
+    "subItems": []
+  },
+  {
+    "word": "Along",
+    "phonetic": "/əˈlɒŋ/",
+    "pos": "(prep./adv.)",
+    "meaning": "dọc theo",
+    "subItems": [
+      {
+        "word": "Go a[long]",
+        "phonetic": "/ɡəʊ əˈlɒŋ/",
+        "pos": "(v. phr.)",
+        "meaning": "đi dọc theo"
+      }
+    ]
+  },
+  {
+    "word": "[Al]ternative",
+    "phonetic": "/ɒlˈtɜː.nə.tɪv/",
+    "pos": "(adj./n.)",
+    "meaning": "thay thế; sự lựa chọn thay thế",
+    "subItems": []
+  },
+  {
+    "word": "Avoid",
+    "phonetic": "/əˈvɔɪd/",
+    "pos": "(v.)",
+    "meaning": "tránh, né tránh",
+    "subItems": []
+  },
+  {
+    "word": "Bad",
+    "phonetic": "/bæd/",
+    "pos": "(adj.)",
+    "meaning": "xấu, tệ, kém",
+    "subItems": [
+      {
+        "word": "Worse",
+        "phonetic": "/wɜːs/",
+        "pos": "(comparative adj.)",
+        "meaning": "tệ hơn, kém hơn"
+      },
+      {
+        "word": "The wors[t]",
+        "phonetic": "/ðə wɜːst/",
+        "pos": "(superlative adj.)",
+        "meaning": "tệ nhất, kém nhất"
+      }
+    ]
+  },
+  {
+    "word": "Become",
+    "phonetic": "/bɪˈkʌm/",
+    "pos": "(v.)",
+    "meaning": "trở nên, trở thành",
+    "subItems": []
+  },
+  {
+    "word": "Benefit",
+    "phonetic": "/ˈben.ɪ.fɪt/",
+    "pos": "(n./v.)",
+    "meaning": "lợi ích; mang lại lợi ích, có lợi cho",
+    "subItems": []
+  },
+  {
+    "word": "Bin",
+    "phonetic": "/bɪn/",
+    "pos": "(n.)",
+    "meaning": "thùng đựng rác, thùng chứa",
+    "subItems": [
+      {
+        "word": "Waste bin",
+        "phonetic": "/ˈweɪst bɪn/",
+        "pos": "(n. phr.)",
+        "meaning": "thùng rác"
+      }
+    ]
+  },
+  {
+    "word": "Care[ful]",
+    "phonetic": "/ˈkeə.fəl/",
+    "pos": "(adj.)",
+    "meaning": "cẩn thận",
+    "subItems": [
+      {
+        "word": "Care[fully]",
+        "phonetic": "/ˈkeə.fə.li/",
+        "pos": "(adv.)",
+        "meaning": "một cách cẩn thận"
+      }
+    ]
+  },
+  {
+    "word": "Catch the bus",
+    "phonetic": "/kætʃ ðə bʌs/",
+    "pos": "(v. phr.)",
+    "meaning": "bắt xe buýt, đi xe buýt",
+    "subItems": [
+      {
+        "word": "Take the bus",
+        "phonetic": "/teɪk ðə bʌs/",
+        "pos": "(v. phr.)",
+        "meaning": "đi xe buýt"
+      }
+    ]
+  },
+  {
+    "word": "Cost of living",
+    "phonetic": "/ˌkɒst əv ˈlɪv.ɪŋ/",
+    "pos": "(n. phr.)",
+    "meaning": "chi phí sinh hoạt",
+    "subItems": []
+  },
+  {
+    "word": "Cover",
+    "phonetic": "/ˈkʌv.ər/",
+    "pos": "(v.)",
+    "meaning": "bao gồm, bao phủ, bao hàm",
+    "subItems": []
+  },
+  {
+    "word": "Dangerous",
+    "phonetic": "/ˈdeɪn.dʒər.əs/",
+    "pos": "(adj.)",
+    "meaning": "nguy hiểm",
+    "subItems": []
+  },
+  {
+    "word": "Distance",
+    "phonetic": "/ˈdɪs.təns/",
+    "pos": "(n.)",
+    "meaning": "khoảng cách",
+    "subItems": []
+  },
+  {
+    "word": "E[mission]",
+    "phonetic": "/ɪˈmɪʃ.ən/",
+    "pos": "(n.)",
+    "meaning": "sự phát thải, khí thải",
+    "subItems": [
+      {
+        "word": "Car[bon] e[mission]",
+        "phonetic": "/ˌkɑː.bən ɪˈmɪʃ.ən/",
+        "pos": "(n. phr.)",
+        "meaning": "khí thải carbon, sự phát thải carbon"
+      }
+    ]
+  },
+  {
+    "word": "[En]gine",
+    "phonetic": "/ˈen.dʒɪn/",
+    "pos": "(n.)",
+    "meaning": "động cơ",
+    "subItems": []
+  },
+  {
+    "word": "Especially",
+    "phonetic": "/ɪˈspeʃ.əl.i/",
+    "pos": "(adv.)",
+    "meaning": "đặc biệt là, nhất là",
+    "subItems": []
+  },
+  {
+    "word": "Expensive",
+    "phonetic": "/ɪkˈspen.sɪv/",
+    "pos": "(adj.)",
+    "meaning": "đắt đỏ",
+    "subItems": [
+      {
+        "word": "Cheap",
+        "phonetic": "/tʃiːp/",
+        "pos": "(adj.)",
+        "meaning": "rẻ, không đắt"
+      }
+    ]
+  },
+  {
+    "word": "Fell off",
+    "phonetic": "/fel ɒf/",
+    "pos": "(phr. v., past tense)",
+    "meaning": "đã ngã khỏi, đã rơi khỏi",
+    "subItems": []
+  },
+  {
+    "word": "Go after",
+    "phonetic": "/ɡəʊ ˈɑːf.tər/",
+    "pos": "(phr. v.)",
+    "meaning": "đuổi theo, theo đuổi",
+    "subItems": []
+  },
+  {
+    "word": "[Har]bour",
+    "phonetic": "/ˈhɑː.bər/",
+    "pos": "(n.)",
+    "meaning": "bến cảng, cảng biển",
+    "subItems": []
+  },
+  {
+    "word": "Healthcare cost",
+    "phonetic": "/ˈhelθ.keər kɒst/",
+    "pos": "(n. phr.)",
+    "meaning": "chi phí chăm sóc sức khỏe, chi phí y tế",
+    "subItems": []
+  },
+  {
+    "word": "How to",
+    "phonetic": "/ˈhaʊ tə/",
+    "pos": "(structure)",
+    "meaning": "cách làm gì, làm thế nào để",
+    "subItems": []
+  },
+  {
+    "word": "[Ho]wever",
+    "phonetic": "/haʊˈev.ər/",
+    "pos": "(adv.)",
+    "meaning": "tuy nhiên, thế nhưng",
+    "subItems": []
+  },
+  {
+    "word": "Hurry up",
+    "phonetic": "/ˌhʌr.i ˈʌp/",
+    "pos": "(phr. v.)",
+    "meaning": "nhanh lên, khẩn trương lên",
+    "subItems": []
+  },
+  {
+    "word": "Improve",
+    "phonetic": "/ɪmˈpruːv/",
+    "pos": "(v.)",
+    "meaning": "cải thiện, cải tiến, trở nên tốt hơn",
+    "subItems": []
+  },
+  {
+    "word": "[In]come",
+    "phonetic": "/ˈɪn.kʌm/",
+    "pos": "(n.)",
+    "meaning": "thu nhập",
+    "subItems": [
+      {
+        "word": "Low [in]come",
+        "phonetic": "/ˌləʊ ˈɪn.kʌm/",
+        "pos": "(n. phr.)",
+        "meaning": "thu nhập thấp"
+      }
+    ]
+  },
+  {
+    "word": "Inexperienced",
+    "phonetic": "/ˌɪn.ɪkˈspɪə.ri.ənst/",
+    "pos": "(adj.)",
+    "meaning": "thiếu kinh nghiệm, chưa có kinh nghiệm",
+    "subItems": [
+      {
+        "word": "Inexpe[ri]enced driver",
+        "phonetic": "/ˌɪn.ɪkˈspɪə.ri.ənst ˈdraɪ.vər/",
+        "pos": "(n. phr.)",
+        "meaning": "người lái xe thiếu kinh nghiệm"
+      }
+    ]
+  },
+  {
+    "word": "In[stead of]",
+    "phonetic": "/ɪnˈsted əv/",
+    "pos": "(prep. phr.)",
+    "meaning": "thay vì",
+    "subItems": []
+  },
+  {
+    "word": "Jam",
+    "phonetic": "/dʒæm/",
+    "pos": "(n.)",
+    "meaning": "sự ùn tắc, sự tắc nghẽn",
+    "subItems": [
+      {
+        "word": "Traffic jam",
+        "phonetic": "/ˈtræf.ɪk dʒæm/",
+        "pos": "(n. phr.)",
+        "meaning": "tình trạng ùn tắc giao thông, kẹt xe"
+      }
+    ]
+  },
+  {
+    "word": "Kind of",
+    "phonetic": "/ˈkaɪnd əv/",
+    "pos": "(n. phr.)",
+    "meaning": "loại, kiểu",
+    "subItems": []
+  },
+  {
+    "word": "Likely",
+    "phonetic": "/ˈlaɪ.kli/",
+    "pos": "(adj.)",
+    "meaning": "có khả năng xảy ra, có khả năng",
+    "subItems": [
+      {
+        "word": "The most likely",
+        "phonetic": "/ðə məʊst ˈlaɪ.kli/",
+        "pos": "(superlative adj.)",
+        "meaning": "có khả năng cao nhất, dễ xảy ra nhất"
+      }
+    ]
+  },
+  {
+    "word": "Little",
+    "phonetic": "/ˈlɪt.əl/",
+    "pos": "(adj.)",
+    "meaning": "nhỏ, bé",
+    "subItems": [
+      {
+        "word": "Little sister",
+        "phonetic": "/ˈlɪt.əl ˈsɪs.tər/",
+        "pos": "(n. phr.)",
+        "meaning": "em gái nhỏ"
+      }
+    ]
+  },
+  {
+    "word": "Male",
+    "phonetic": "/meɪl/",
+    "pos": "(adj./n.)",
+    "meaning": "thuộc nam giới; nam giới",
+    "subItems": [
+      {
+        "word": "Young male driver",
+        "phonetic": "/ˌjʌŋ meɪl ˈdraɪ.vər/",
+        "pos": "(n. phr.)",
+        "meaning": "người lái xe nam trẻ tuổi"
+      }
+    ]
+  },
+  {
+    "word": "Miss",
+    "phonetic": "/mɪs/",
+    "pos": "(v.)",
+    "meaning": "bỏ lỡ, lỡ (chuyến xe, cơ hội)",
+    "subItems": []
+  },
+  {
+    "word": "Nearly",
+    "phonetic": "/ˈnɪə.li/",
+    "pos": "(adv.)",
+    "meaning": "suýt, gần như, hầu như",
+    "subItems": []
+  },
+  {
+    "word": "Obey",
+    "phonetic": "/əˈbeɪ/",
+    "pos": "(v.)",
+    "meaning": "tuân thủ, chấp hành",
+    "subItems": [
+      {
+        "word": "Be obeyed",
+        "phonetic": "/bi əˈbeɪd/",
+        "pos": "(passive structure)",
+        "meaning": "được tuân thủ, được chấp hành"
+      }
+    ]
+  },
+  {
+    "word": "Older driver",
+    "phonetic": "/ˈəʊl.dər ˈdraɪ.vər/",
+    "pos": "(n. phr.)",
+    "meaning": "người lái xe lớn tuổi hơn",
+    "subItems": []
+  },
+  {
+    "word": "Overweight",
+    "phonetic": "/ˌəʊ.vəˈweɪt/",
+    "pos": "(adj.)",
+    "meaning": "thừa cân",
+    "subItems": []
+  },
+  {
+    "word": "Passenger",
+    "phonetic": "/ˈpæs.ən.dʒər/",
+    "pos": "(n.)",
+    "meaning": "hành khách, người đi cùng trên phương tiện",
+    "subItems": []
+  },
+  {
+    "word": "Prevent",
+    "phonetic": "/prɪˈvent/",
+    "pos": "(v.)",
+    "meaning": "ngăn chặn, ngăn ngừa, phòng tránh",
+    "subItems": [
+      {
+        "word": "Be prevented",
+        "phonetic": "/bi prɪˈven.tɪd/",
+        "pos": "(passive structure)",
+        "meaning": "được ngăn chặn, được ngăn ngừa"
+      }
+    ]
+  },
+  {
+    "word": "Probably",
+    "phonetic": "/ˈprɒb.ə.bli/",
+    "pos": "(adv.)",
+    "meaning": "có lẽ, rất có thể",
+    "subItems": []
+  },
+  {
+    "word": "Provide",
+    "phonetic": "/prəˈvaɪd/",
+    "pos": "(v.)",
+    "meaning": "cung cấp",
+    "subItems": []
+  },
+  {
+    "word": "Quick",
+    "phonetic": "/kwɪk/",
+    "pos": "(adj.)",
+    "meaning": "nhanh, nhanh chóng",
+    "subItems": [
+      {
+        "word": "Quicker",
+        "phonetic": "/ˈkwɪk.ər/",
+        "pos": "(comparative adj.)",
+        "meaning": "nhanh hơn"
+      }
+    ]
+  },
+  {
+    "word": "Quite",
+    "phonetic": "/kwaɪt/",
+    "pos": "(adv.)",
+    "meaning": "khá, tương đối",
+    "subItems": [
+      {
+        "word": "Quite good",
+        "phonetic": "/ˌkwaɪt ˈɡʊd/",
+        "pos": "(adj. phr.)",
+        "meaning": "khá tốt"
+      }
+    ]
+  },
+  {
+    "word": "Record",
+    "phonetic": "/ˈrek.ɔːd/",
+    "pos": "(n.)",
+    "meaning": "thành tích, hồ sơ, số liệu ghi nhận",
+    "subItems": [
+      {
+        "word": "The worst acci[d]ent record",
+        "phonetic": "/ðə wɜːst ˈæk.sɪ.dənt ˈrek.ɔːd/",
+        "pos": "(n. phr.)",
+        "meaning": "thành tích an toàn giao thông kém nhất, hồ sơ tai nạn tồi tệ nhất"
+      }
+    ]
+  },
+  {
+    "word": "Reduce",
+    "phonetic": "/rɪˈdjuːs/",
+    "pos": "(v.)",
+    "meaning": "giảm, làm giảm, cắt giảm",
+    "subItems": []
+  },
+  {
+    "word": "Re[fer] to",
+    "phonetic": "/rɪˈfɜː tə/",
+    "pos": "(phr. v.)",
+    "meaning": "đề cập đến, chỉ, nói đến",
+    "subItems": [
+      {
+        "word": "[Common]ly re[fer] to",
+        "phonetic": "/ˈkɒm.ən.li rɪˈfɜː tə/",
+        "pos": "(v. phr.)",
+        "meaning": "thường dùng để chỉ, thường đề cập đến"
+      }
+    ]
+  },
+  {
+    "word": "Role",
+    "phonetic": "/rəʊl/",
+    "pos": "(n.)",
+    "meaning": "vai trò",
+    "subItems": [
+      {
+        "word": "[Importan][t] role",
+        "phonetic": "/ɪmˈpɔː.tənt rəʊl/",
+        "pos": "(n. phr.)",
+        "meaning": "vai trò quan trọng"
+      }
+    ]
+  },
+  {
+    "word": "Rub[bish]",
+    "phonetic": "/ˈrʌb.ɪʃ/",
+    "pos": "(n.)",
+    "meaning": "rác, rác thải",
+    "subItems": []
+  },
+  {
+    "word": "Rule",
+    "phonetic": "/ruːl/",
+    "pos": "(n.)",
+    "meaning": "quy tắc, luật lệ, quy định",
+    "subItems": [
+      {
+        "word": "Tra[ffic] rule",
+        "phonetic": "/ˈtræf.ɪk ruːl/",
+        "pos": "(n. phr.)",
+        "meaning": "luật giao thông, quy tắc giao thông"
+      }
+    ]
+  },
+  {
+    "word": "[Rush] hour",
+    "phonetic": "/ˈrʌʃ ˌaʊər/",
+    "pos": "(n. phr.)",
+    "meaning": "giờ cao điểm",
+    "subItems": []
+  },
+  {
+    "word": "Sa[fe]ly",
+    "phonetic": "/ˈseɪf.li/",
+    "pos": "(adv.)",
+    "meaning": "một cách an toàn",
+    "subItems": []
+  },
+  {
+    "word": "[Station]",
+    "phonetic": "/ˈsteɪ.ʃən/",
+    "pos": "(n.)",
+    "meaning": "nhà ga, trạm",
+    "subItems": [
+      {
+        "word": "The [station] name",
+        "phonetic": "/ðə ˈsteɪ.ʃən neɪm/",
+        "pos": "(n. phr.)",
+        "meaning": "tên nhà ga, tên trạm"
+      }
+    ]
+  },
+  {
+    "word": "Strict[ly]",
+    "phonetic": "/ˈstrɪkt.li/",
+    "pos": "(adv.)",
+    "meaning": "một cách nghiêm ngặt, nghiêm chỉnh",
+    "subItems": []
+  },
+  {
+    "word": "[Survey]",
+    "phonetic": "/ˈsɜː.veɪ/",
+    "pos": "(n.)",
+    "meaning": "cuộc khảo sát",
+    "subItems": [
+      {
+        "word": "[Recent] [survey]",
+        "phonetic": "/ˈriː.sənt ˈsɜː.veɪ/",
+        "pos": "(n. phr.)",
+        "meaning": "cuộc khảo sát gần đây"
+      }
+    ]
+  },
+  {
+    "word": "Take care of",
+    "phonetic": "/teɪk ˈkeər əv/",
+    "pos": "(phr. v.)",
+    "meaning": "chăm sóc, trông nom",
+    "subItems": []
+  },
+  {
+    "word": "Term",
+    "phonetic": "/tɜːm/",
+    "pos": "(n.)",
+    "meaning": "thuật ngữ, từ ngữ",
+    "subItems": []
+  },
+  {
+    "word": "There[fore]",
+    "phonetic": "/ˈðeə.fɔːr/",
+    "pos": "(adv.)",
+    "meaning": "vì vậy, do đó, bởi vậy",
+    "subItems": []
+  },
+  {
+    "word": "Tram",
+    "phonetic": "/træm/",
+    "pos": "(n.)",
+    "meaning": "xe điện, tàu điện mặt đất",
+    "subItems": []
+  },
+  {
+    "word": "Tran[sport]",
+    "phonetic": "/ˈtræn.spɔːt/",
+    "pos": "(n.)",
+    "meaning": "giao thông, phương tiện vận tải",
+    "subItems": [
+      {
+        "word": "Pub[lic] tran[sport]",
+        "phonetic": "/ˌpʌb.lɪk ˈtræn.spɔːt/",
+        "pos": "(n. phr.)",
+        "meaning": "phương tiện giao thông công cộng"
+      }
+    ]
+  },
+  {
+    "word": "[Under]ground",
+    "phonetic": "/ˌʌn.də.ɡraʊnd/",
+    "pos": "(n.)",
+    "meaning": "tàu điện ngầm, hệ thống tàu điện ngầm",
+    "subItems": []
+  },
+  {
+    "word": "[U]ser",
+    "phonetic": "/ˈjuː.zər/",
+    "pos": "(n.)",
+    "meaning": "người sử dụng",
+    "subItems": [
+      {
+        "word": "[Road] user",
+        "phonetic": "/ˈrəʊd ˌjuː.zər/",
+        "pos": "(n. phr.)",
+        "meaning": "người tham gia giao thông"
+      }
+    ]
+  },
+  {
+    "word": "Ve[hi]cle",
+    "phonetic": "/ˈviː.ə.kəl/",
+    "pos": "(n.)",
+    "meaning": "phương tiện, xe cộ",
+    "subItems": []
+  },
+  {
+    "word": "Wash the [di]shes",
+    "phonetic": "/wɒʃ ðə ˈdɪʃ.ɪz/",
+    "pos": "(v. phr.)",
+    "meaning": "rửa bát, rửa chén",
+    "subItems": []
+  },
+  {
+    "word": "Wife",
+    "phonetic": "/waɪf/",
+    "pos": "(n.)",
+    "meaning": "vợ",
+    "subItems": [
+      {
+        "word": "[Wives]",
+        "phonetic": "/waɪvz/",
+        "pos": "(plural n.)",
+        "meaning": "những người vợ"
+      },
+      {
+        "word": "Hus[band]",
+        "phonetic": "/ˈhʌz.bənd/",
+        "pos": "(n.)",
+        "meaning": "chồng"
+      }
+    ]
+  },
+  {
+    "word": "[Women]",
+    "phonetic": "/ˈwɪm.ɪn/",
+    "pos": "(plural n.)",
+    "meaning": "những người phụ nữ",
+    "subItems": []
+  }
+]
