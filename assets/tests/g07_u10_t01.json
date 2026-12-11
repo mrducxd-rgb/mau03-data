@@ -1,0 +1,677 @@
+{
+  "title": "CLASS 7 UNIT 7 TEST 1",
+  "sections": [
+    {
+      "header": "GRAMMAR — Part 1",
+      "instruction": "Write sentences with It. Use these cues. (Example: 500 metres / my house / nearest shop. → It is about 500 metres from my house to the nearest shop.)",
+      "questions": [
+        {
+          "id": "g1_1",
+          "type": "text_input",
+          "prompt": "1. 700 metres / my flat / Youth Club.",
+          "answer": "It is about 700 metres from my flat to the Youth Club.",
+          "translation": "Khoảng cách từ căn hộ của tôi đến Câu lạc bộ Thanh niên là khoảng 700 mét."
+        },
+        {
+          "id": "g1_2",
+          "type": "text_input",
+          "prompt": "2. 5 kilometres (km) / my village / nearest town.",
+          "answer": "It is about 5 kilometres from my village to the nearest town.",
+          "translation": "Khoảng cách từ làng của tôi đến thị trấn gần nhất là khoảng 5 km."
+        },
+        {
+          "id": "g1_3",
+          "type": "text_input",
+          "prompt": "3. about 120 km / Ho Chi Minh City / Vung Tau.",
+          "answer": "It is about 120 km from Ho Chi Minh City to Vung Tau.",
+          "translation": "Khoảng cách từ Thành phố Hồ Chí Minh đến Vũng Tàu là khoảng 120 km."
+        },
+        {
+          "id": "g1_4",
+          "type": "text_input",
+          "prompt": "4. 384,400 km / the Earth / the Moon.",
+          "answer": "It is about 384,400 km from the Earth to the Moon.",
+          "translation": "Khoảng cách từ Trái Đất đến Mặt Trăng là khoảng 384.400 km."
+        },
+        {
+          "id": "g1_5",
+          "type": "text_input",
+          "prompt": "5. not very far / Ha Noi centre / Noi Bai Airport.",
+          "answer": "It is not very far from Ha Noi centre to Noi Bai Airport.",
+          "translation": "Từ trung tâm Hà Nội đến Sân bay Nội Bài không xa lắm."
+        }
+      ]
+    },
+    {
+      "header": "GRAMMAR — Part 2",
+      "instruction": "Choose the correct option in brackets.",
+      "questions": [
+        {
+          "id": "g2_1",
+          "type": "mcq",
+          "prompt": "1. That's an interesting book. You ______ read it.",
+          "options": ["should", "shouldn't"],
+          "answer": "should",
+          "translation": "Đó là một cuốn sách hay. Bạn nên đọc nó."
+        },
+        {
+          "id": "g2_2",
+          "type": "mcq",
+          "prompt": "2. You nearly fell off your bike! You really ______ be more careful.",
+          "options": ["should", "shouldn't"],
+          "answer": "should",
+          "translation": "Bạn suýt nữa thì ngã xe đạp rồi! Bạn thực sự nên cẩn thận hơn."
+        },
+        {
+          "id": "g2_3",
+          "type": "mcq",
+          "prompt": "3. We ______ go swimming right after eating.",
+          "options": ["should", "shouldn't"],
+          "answer": "shouldn't",
+          "translation": "Chúng ta không nên đi bơi ngay sau khi ăn."
+        },
+        {
+          "id": "g2_4",
+          "type": "mcq",
+          "prompt": "4. I think that he ______ eat less. He's becoming overweight.",
+          "options": ["should", "shouldn't"],
+          "answer": "should",
+          "translation": "Tôi nghĩ anh ấy nên ăn ít lại. Anh ấy đang trở nên thừa cân rồi."
+        },
+        {
+          "id": "g2_5",
+          "type": "mcq",
+          "prompt": "5. There are a lot of cars out today. He ______ drive so fast.",
+          "options": ["should", "shouldn't"],
+          "answer": "shouldn't",
+          "translation": "Hôm nay ngoài đường có rất nhiều ô tô. Anh ấy không nên lái xe nhanh như vậy."
+        }
+      ]
+    },
+    {
+      "header": "GRAMMAR — Part 3",
+      "instruction": "Complete each sentence, using should / shouldn't.",
+      "questions": [
+        {
+          "id": "g3_1",
+          "type": "text_input",
+          "prompt": "1. We __________ ride our motorbikes very fast in the rain.",
+          "answer": "shouldn't",
+          "translation": "Chúng ta không nên chạy xe máy quá nhanh dưới trời mưa."
+        },
+        {
+          "id": "g3_2",
+          "type": "text_input",
+          "prompt": "2. You __________ study instead of watching YouTube.",
+          "answer": "should",
+          "translation": "Bạn nên học bài thay vì xem YouTube."
+        },
+        {
+          "id": "g3_3",
+          "type": "text_input",
+          "prompt": "3. My little sister __________ play outside late at night.",
+          "answer": "shouldn't",
+          "translation": "Em gái nhỏ của tôi không nên chơi ở ngoài vào đêm khuya."
+        },
+        {
+          "id": "g3_4",
+          "type": "text_input",
+          "prompt": "4. You __________ help your mum wash the dishes after dinner.",
+          "answer": "should",
+          "translation": "Bạn nên giúp mẹ rửa bát sau bữa tối."
+        },
+        {
+          "id": "g3_5",
+          "type": "text_input",
+          "prompt": "5. You look tired. You __________ probably get some sleep.",
+          "answer": "should",
+          "translation": "Trông bạn mệt mỏi quá. Có lẽ bạn nên đi ngủ một chút."
+        },
+        {
+          "id": "g3_6",
+          "type": "text_input",
+          "prompt": "6. The children __________ eat so much ice cream.",
+          "answer": "shouldn't",
+          "translation": "Trẻ em không nên ăn quá nhiều kem."
+        }
+      ]
+    },
+    {
+      "header": "GRAMMAR — Part 4",
+      "instruction": "Choose A, B, or C to complete the sentences.",
+      "questions": [
+        {
+          "id": "g4_1",
+          "type": "mcq",
+          "prompt": "1. You ______ put the rubbish in the waste bins over there.",
+          "options": ["A. should", "B. would", "C. shouldn't"],
+          "answer": "A. should",
+          "translation": "Bạn nên bỏ rác vào những thùng rác ở đằng kia."
+        },
+        {
+          "id": "g4_2",
+          "type": "mcq",
+          "prompt": "2. You ______ be over eighteen to ride a motorbike.",
+          "options": ["A. would", "B. must", "C. could"],
+          "answer": "B. must",
+          "translation": "Bạn phải trên mười tám tuổi mới được đi xe máy."
+        },
+        {
+          "id": "g4_3",
+          "type": "mcq",
+          "prompt": "3. Children ______ ride their bikes too fast.",
+          "options": ["A. mightn't", "B. wouldn't", "C. shouldn't"],
+          "answer": "C. shouldn't",
+          "translation": "Trẻ em không nên đạp xe quá nhanh."
+        },
+        {
+          "id": "g4_4",
+          "type": "mcq",
+          "prompt": "4. I am a bit lost. ______ you help me, please?",
+          "options": ["A. Could", "B. Should", "C. Might"],
+          "answer": "A. Could",
+          "translation": "Tôi hơi bị lạc đường. Làm ơn giúp tôi được không?"
+        },
+        {
+          "id": "g4_5",
+          "type": "mcq",
+          "prompt": "5. You ______ eat so many cookies. Too much sugar is bad for you.",
+          "options": ["A. couldn't", "B. wouldn't", "C. shouldn't"],
+          "answer": "C. shouldn't",
+          "translation": "Bạn không nên ăn quá nhiều bánh quy. Ăn quá nhiều đường không tốt cho bạn."
+        },
+        {
+          "id": "g4_6",
+          "type": "mcq",
+          "prompt": "6. This is a big park. You ______ run or cycle here.",
+          "options": ["A. should", "B. can", "C. could"],
+          "answer": "B. can",
+          "translation": "Đây là một công viên lớn. Bạn có thể chạy bộ hoặc đạp xe ở đây."
+        }
+      ]
+    },
+    {
+      "header": "VOCABULARY AND READING — Part 1",
+      "instruction": "Choose the correct option for each gap in each of the sentences.",
+      "questions": [
+        {
+          "id": "vr1_1",
+          "type": "mcq",
+          "prompt": "1. – \"How did she get here?\" – \"______\"",
+          "options": [
+            "A. She came by train.",
+            "B. She came here last night.",
+            "C. The train was crowded.",
+            "D. Is it far from here?"
+          ],
+          "answer": "A. She came by train.",
+          "translation": "– \"Cô ấy đến đây bằng cách nào?\" – \"Cô ấy đến bằng tàu hỏa.\""
+        },
+        {
+          "id": "vr1_2",
+          "type": "mcq",
+          "prompt": "2. My mum ______ the bus to work every morning, but my dad drives.",
+          "options": ["A. catches", "B. goes", "C. does", "D. runs"],
+          "answer": "A. catches",
+          "translation": "Mẹ tôi bắt xe buýt đi làm mỗi sáng, còn bố tôi thì lái xe."
+        },
+        {
+          "id": "vr1_3",
+          "type": "mcq",
+          "prompt": "3. Traffic accidents can be prevented if people ______ the rules.",
+          "options": ["A. remember", "B. obey", "C. go after", "D. take care of"],
+          "answer": "B. obey",
+          "translation": "Tai nạn giao thông có thể được ngăn ngừa nếu mọi người tuân thủ luật lệ."
+        },
+        {
+          "id": "vr1_4",
+          "type": "mcq",
+          "prompt": "4. You should look right and left when you go ______ the road.",
+          "options": ["A. along", "B. up", "C. down", "D. across"],
+          "answer": "D. across",
+          "translation": "Bạn nên nhìn bên phải và bên trái khi đi băng qua đường."
+        },
+        {
+          "id": "vr1_5",
+          "type": "mcq",
+          "prompt": "5. Hurry up, or we'll ______ the last bus.",
+          "options": ["A. lose", "B. avoid", "C. miss", "D. drop"],
+          "answer": "C. miss",
+          "translation": "Nhanh lên, nếu không chúng ta sẽ lỡ chuyến xe buýt cuối cùng."
+        },
+        {
+          "id": "vr1_6",
+          "type": "mcq",
+          "prompt": "6. She's always tired. She ______ go to bed late every night.",
+          "options": ["A. wouldn't", "B. shouldn't", "C. mightn't", "D. couldn't"],
+          "answer": "B. shouldn't",
+          "translation": "Cô ấy lúc nào cũng mệt mỏi. Cô ấy không nên thức khuya mỗi tối."
+        },
+        {
+          "id": "vr1_7",
+          "type": "mcq",
+          "prompt": "7. The public ______ in this city is quite good, and it's not expensive.",
+          "options": ["A. journey", "B. travel", "C. vehicle", "D. transport"],
+          "answer": "D. transport",
+          "translation": "Giao thông công cộng ở thành phố này khá tốt và không đắt đỏ."
+        },
+        {
+          "id": "vr1_8",
+          "type": "mcq",
+          "prompt": "8. ______ is not very far from here to the harbour.",
+          "options": ["A. There", "B. This", "C. It", "D. That"],
+          "answer": "C. It",
+          "translation": "Từ đây đến bến cảng không xa lắm."
+        }
+      ]
+    },
+    {
+      "header": "VOCABULARY AND READING — Part 2",
+      "instruction": "Read the following passage and decide whether the statements are true (T) or false (F).",
+      "passage": "Who are the best drivers? According to a recent survey, young and inexperienced drivers are the most likely to have an accident. Older drivers are more careful. Young men have the worst accident record of all. They often drive faster cars with bigger engines. One of the most interesting findings in the survey is that passengers can affect the driver. When young male drivers drive their friends, their driving becomes worse. When their wives or girlfriends are in the car; however, their driving improves. But this is not true for women. Their driving is more dangerous when their husbands or boyfriends are in the car. However, if their children are riding in the car, they drive more slowly and safely.",
+      "passageBilingual": [
+        {
+          "en": "Who are the best drivers?",
+          "vi": "Ai là những người lái xe giỏi nhất?"
+        },
+        {
+          "en": "According to a recent survey, young and inexperienced drivers are the most likely to have an accident.",
+          "vi": "Theo một cuộc khảo sát gần đây, những người lái xe trẻ tuổi và thiếu kinh nghiệm có khả năng gặp tai nạn cao nhất."
+        },
+        {
+          "en": "Older drivers are more careful.",
+          "vi": "Những người lái xe lớn tuổi hơn thì cẩn thận hơn."
+        },
+        {
+          "en": "Young men have the worst accident record of all.",
+          "vi": "Nam giới trẻ tuổi có hồ sơ tai nạn tồi tệ nhất trong tất cả."
+        },
+        {
+          "en": "They often drive faster cars with bigger engines.",
+          "vi": "Họ thường lái những chiếc xe nhanh hơn với động cơ lớn hơn."
+        },
+        {
+          "en": "One of the most interesting findings in the survey is that passengers can affect the driver.",
+          "vi": "Một trong những phát hiện thú vị nhất của cuộc khảo sát là hành khách có thể ảnh hưởng đến người lái xe."
+        },
+        {
+          "en": "When young male drivers drive their friends, their driving becomes worse.",
+          "vi": "Khi các tài xế nam trẻ chở bạn bè, việc lái xe của họ trở nên tệ hơn."
+        },
+        {
+          "en": "When their wives or girlfriends are in the car; however, their driving improves.",
+          "vi": "Tuy nhiên, khi có vợ hoặc bạn gái ngồi trong xe, việc lái xe của họ lại cải thiện hơn."
+        },
+        {
+          "en": "But this is not true for women.",
+          "vi": "Nhưng điều này không đúng với phụ nữ."
+        },
+        {
+          "en": "Their driving is more dangerous when their husbands or boyfriends are in the car.",
+          "vi": "Việc lái xe của họ nguy hiểm hơn khi có chồng hoặc bạn trai ngồi trên xe."
+        },
+        {
+          "en": "However, if their children are riding in the car, they drive more slowly and safely.",
+          "vi": "Tuy nhiên, nếu có con cái đi cùng trên xe, họ lại lái xe chậm hơn và an toàn hơn."
+        }
+      ],
+      "questions": [
+        {
+          "id": "vr2_1",
+          "type": "checkbox_row",
+          "prompt": "1. According to the survey, young and inexperienced drivers are the most likely to have an accident.",
+          "columns": ["T", "F"],
+          "answers": ["T"],
+          "translation": "Theo khảo sát, những người lái xe trẻ tuổi và thiếu kinh nghiệm có khả năng gặp tai nạn cao nhất. (Đúng)"
+        },
+        {
+          "id": "vr2_2",
+          "type": "checkbox_row",
+          "prompt": "2. Generally, older men are likely to drive fast cars with big engines.",
+          "columns": ["T", "F"],
+          "answers": ["F"],
+          "translation": "Nhìn chung, những người đàn ông lớn tuổi có xu hướng lái xe nhanh với động cơ lớn. (Sai — bài đọc nói nam giới trẻ tuổi mới làm vậy)"
+        },
+        {
+          "id": "vr2_3",
+          "type": "checkbox_row",
+          "prompt": "3. Passengers have an effect on the driver.",
+          "columns": ["T", "F"],
+          "answers": ["T"],
+          "translation": "Hành khách có ảnh hưởng đến người lái xe. (Đúng)"
+        },
+        {
+          "id": "vr2_4",
+          "type": "checkbox_row",
+          "prompt": "4. When men have their wives or girlfriends in the car, they drive worse.",
+          "columns": ["T", "F"],
+          "answers": ["F"],
+          "translation": "Khi đàn ông chở vợ hoặc bạn gái trên xe, họ lái xe tệ hơn. (Sai — họ lái xe tốt hơn)"
+        },
+        {
+          "id": "vr2_5",
+          "type": "checkbox_row",
+          "prompt": "5. When children are in the car, mothers drive more slowly and safely.",
+          "columns": ["T", "F"],
+          "answers": ["T"],
+          "translation": "Khi có con cái trên xe, các bà mẹ lái xe chậm hơn và an toàn hơn. (Đúng)"
+        }
+      ]
+    },
+    {
+      "header": "VOCABULARY AND READING — Part 3",
+      "instruction": "Read the text and decide which answer A, B, C, or D best fills each gap.",
+      "passage": "When you are in Hong Kong, you can go about by taxi, by tram, by bus, or (1) ______ underground. I prefer the underground (2) ______ it is fast, easy and cheap. There are (3) ______ trams and buses in Hong Kong, and one cannot drive on the road (4) ______ and without stopping many times. The underground is therefore usually quicker (5) ______ taxis or buses. If you do not know Hong Kong very well, it is very difficult (6) ______ the bus you want. You can take a taxi, but it is (7) ______ expensive than the underground or a bus.\nAt the underground you can find good maps that tell you the station names and show you (8) ______ to get to them, so that it is easy to find your way.",
+      "passageBilingual": [
+        {
+          "en": "When you are in Hong Kong, you can go about by taxi, by tram, by bus, or by underground.",
+          "vi": "Khi ở Hồng Kông, bạn có thể đi lại bằng taxi, xe điện, xe buýt hoặc tàu điện ngầm."
+        },
+        {
+          "en": "I prefer the underground because it is fast, easy and cheap.",
+          "vi": "Tôi thích đi tàu điện ngầm hơn vì nó nhanh, dễ đi và rẻ."
+        },
+        {
+          "en": "There are many trams and buses in Hong Kong, and one cannot drive on the road quickly and without stopping many times.",
+          "vi": "Có rất nhiều xe điện và xe buýt ở Hồng Kông, và người ta không thể lái xe nhanh trên đường mà không phải dừng lại nhiều lần."
+        },
+        {
+          "en": "The underground is therefore usually quicker than taxis or buses.",
+          "vi": "Do đó, tàu điện ngầm thường nhanh hơn taxi hoặc xe buýt."
+        },
+        {
+          "en": "If you do not know Hong Kong very well, it is very difficult to find the bus you want.",
+          "vi": "Nếu bạn không rành Hồng Kông lắm, rất khó để tìm được tuyến xe buýt bạn muốn."
+        },
+        {
+          "en": "You can take a taxi, but it is more expensive than the underground or a bus.",
+          "vi": "Bạn có thể đi taxi, nhưng nó đắt hơn tàu điện ngầm hoặc xe buýt."
+        },
+        {
+          "en": "At the underground you can find good maps that tell you the station names and show you how to get to them, so that it is easy to find your way.",
+          "vi": "Ở ga tàu điện ngầm, bạn có thể tìm thấy các bản đồ chi tiết cho biết tên nhà ga và chỉ cho bạn cách đi đến đó, vì vậy rất dễ tìm đường."
+        }
+      ],
+      "questions": [
+        {
+          "id": "vr3_1",
+          "type": "mcq",
+          "prompt": "1. ... by taxi, by tram, by bus, or (1) ______ underground.",
+          "options": ["A. in", "B. by", "C. on", "D. with"],
+          "answer": "B. by",
+          "translation": "... bằng taxi, bằng xe điện, bằng xe buýt, hoặc bằng tàu điện ngầm."
+        },
+        {
+          "id": "vr3_2",
+          "type": "mcq",
+          "prompt": "2. I prefer the underground (2) ______ it is fast, easy and cheap.",
+          "options": ["A. because", "B. when", "C. so", "D. but"],
+          "answer": "A. because",
+          "translation": "Tôi thích đi tàu điện ngầm hơn vì nó nhanh, dễ đi và rẻ."
+        },
+        {
+          "id": "vr3_3",
+          "type": "mcq",
+          "prompt": "3. There are (3) ______ trams and buses in Hong Kong...",
+          "options": ["A. some", "B. a lot", "C. many", "D. few"],
+          "answer": "C. many",
+          "translation": "Có rất nhiều xe điện và xe buýt ở Hồng Kông..."
+        },
+        {
+          "id": "vr3_4",
+          "type": "mcq",
+          "prompt": "4. ... and one cannot drive on the road (4) ______ and without stopping many times.",
+          "options": ["A. quick", "B. quicker", "C. quickly", "D. quickest"],
+          "answer": "C. quickly",
+          "translation": "... và người ta không thể lái xe trên đường một cách nhanh chóng mà không dừng lại nhiều lần."
+        },
+        {
+          "id": "vr3_5",
+          "type": "mcq",
+          "prompt": "5. The underground is therefore usually quicker (5) ______ taxis or buses.",
+          "options": ["A. as", "B. than", "C. so", "D. like"],
+          "answer": "B. than",
+          "translation": "Vì vậy tàu điện ngầm thường nhanh hơn taxi hoặc xe buýt."
+        },
+        {
+          "id": "vr3_6",
+          "type": "mcq",
+          "prompt": "6. ... it is very difficult (6) ______ the bus you want.",
+          "options": ["A. finding", "B. to find", "C. found", "D. to finding"],
+          "answer": "B. to find",
+          "translation": "... rất khó để tìm được chuyến xe buýt bạn muốn."
+        },
+        {
+          "id": "vr3_7",
+          "type": "mcq",
+          "prompt": "7. ... but it is (7) ______ expensive than the underground or a bus.",
+          "options": ["A. more", "B. much", "C. as", "D. too"],
+          "answer": "A. more",
+          "translation": "... nhưng nó đắt hơn tàu điện ngầm hoặc xe buýt."
+        },
+        {
+          "id": "vr3_8",
+          "type": "mcq",
+          "prompt": "8. ... and show you (8) ______ to get to them, so that it is easy to find your way.",
+          "options": ["A. who", "B. when", "C. what", "D. how"],
+          "answer": "D. how",
+          "translation": "... và chỉ cho bạn cách đi đến đó, vì vậy rất dễ tìm đường."
+        }
+      ]
+    },
+    {
+      "header": "VOCABULARY AND READING — Part 4",
+      "instruction": "Read the passage and put a suitable word or phrase from the box in each of the gaps. [vehicles | important | healthier | to work | move around | means of travel]",
+      "passage": "Public transport is very important in big cities. It allows a lot of people to (1) ______________ easily. The term “public transport” covers many different types of (2) __________________, but most commonly refers to buses and trains.\nGood transport has lots of benefits for people, businesses, and the environment. For example, good transport can help people go (3) ______________ every day. It can also reduce the time people go to work and the cost of living. Public transport is especially (4) __________________ for people with low income. Public transport also helps us keep our community greener and (5) ______________. It can improve our health and reduce healthcare costs. By providing an alternative (6) ____________________, public transport also has an important role in reducing carbon emission.",
+      "passageBilingual": [
+        {
+          "en": "Public transport is very important in big cities.",
+          "vi": "Giao thông công cộng rất quan trọng ở các thành phố lớn."
+        },
+        {
+          "en": "It allows a lot of people to move around easily.",
+          "vi": "Nó cho phép nhiều người di chuyển xung quanh một cách dễ dàng."
+        },
+        {
+          "en": "The term “public transport” covers many different types of vehicles, but most commonly refers to buses and trains.",
+          "vi": "Thuật ngữ “giao thông công cộng” bao gồm nhiều loại phương tiện khác nhau, nhưng phổ biến nhất là xe buýt và tàu hỏa."
+        },
+        {
+          "en": "Good transport has lots of benefits for people, businesses, and the environment.",
+          "vi": "Giao thông tốt mang lại rất nhiều lợi ích cho người dân, doanh nghiệp và môi trường."
+        },
+        {
+          "en": "For example, good transport can help people go to work every day.",
+          "vi": "Ví dụ, giao thông thuận tiện có thể giúp mọi người đi làm mỗi ngày."
+        },
+        {
+          "en": "It can also reduce the time people go to work and the cost of living.",
+          "vi": "Nó cũng có thể giảm thời gian đi làm của mọi người và giảm chi phí sinh hoạt."
+        },
+        {
+          "en": "Public transport is especially important for people with low income.",
+          "vi": "Giao thông công cộng đặc biệt quan trọng đối với những người có thu nhập thấp."
+        },
+        {
+          "en": "Public transport also helps us keep our community greener and healthier.",
+          "vi": "Giao thông công cộng cũng giúp chúng ta giữ cho cộng đồng xanh hơn và khỏe mạnh hơn."
+        },
+        {
+          "en": "It can improve our health and reduce healthcare costs.",
+          "vi": "Nó có thể cải thiện sức khỏe của chúng ta và giảm chi phí chăm sóc y tế."
+        },
+        {
+          "en": "By providing an alternative means of travel, public transport also has an important role in reducing carbon emission.",
+          "vi": "Bằng cách cung cấp một phương tiện đi lại thay thế, giao thông công cộng cũng đóng vai trò quan trọng trong việc giảm phát thải carbon."
+        }
+      ],
+      "questions": [
+        {
+          "id": "vr4_1",
+          "type": "text_input",
+          "prompt": "1. It allows a lot of people to (1) ______________ easily.",
+          "answer": "move around",
+          "translation": "Nó cho phép nhiều người di chuyển xung quanh một cách dễ dàng."
+        },
+        {
+          "id": "vr4_2",
+          "type": "text_input",
+          "prompt": "2. The term “public transport” covers many different types of (2) __________________, but most commonly refers to buses and trains.",
+          "answer": "vehicles",
+          "translation": "Thuật ngữ “giao thông công cộng” bao gồm nhiều loại phương tiện khác nhau, nhưng phổ biến nhất là xe buýt và tàu hỏa."
+        },
+        {
+          "id": "vr4_3",
+          "type": "text_input",
+          "prompt": "3. For example, good transport can help people go (3) ______________ every day.",
+          "answer": "to work",
+          "translation": "Ví dụ, giao thông thuận tiện có thể giúp mọi người đi làm mỗi ngày."
+        },
+        {
+          "id": "vr4_4",
+          "type": "text_input",
+          "prompt": "4. Public transport is especially (4) __________________ for people with low income.",
+          "answer": "important",
+          "translation": "Giao thông công cộng đặc biệt quan trọng đối với những người có thu nhập thấp."
+        },
+        {
+          "id": "vr4_5",
+          "type": "text_input",
+          "prompt": "5. Public transport also helps us keep our community greener and (5) ______________.",
+          "answer": "healthier",
+          "translation": "Giao thông công cộng cũng giúp chúng ta giữ cho cộng đồng xanh hơn và khỏe mạnh hơn."
+        },
+        {
+          "id": "vr4_6",
+          "type": "text_input",
+          "prompt": "6. By providing an alternative (6) ____________________, public transport also has an important role in reducing carbon emission.",
+          "answer": "means of travel",
+          "translation": "Bằng cách cung cấp một phương tiện đi lại thay thế, giao thông công cộng cũng đóng vai trò quan trọng trong việc giảm phát thải carbon."
+        }
+      ]
+    },
+    {
+      "header": "WRITING — Part 1",
+      "instruction": "Make questions for the underlined parts in the following sentences.",
+      "questions": [
+        {
+          "id": "w1_1",
+          "type": "text_input",
+          "prompt": "1. Most of my classmates go to school by bicycle. (Underlined: by bicycle)",
+          "answer": "How do most of your classmates go to school?",
+          "translation": "Hầu hết các bạn cùng lớp của bạn đi học bằng phương tiện gì?"
+        },
+        {
+          "id": "w1_2",
+          "type": "text_input",
+          "prompt": "2. It is about three kilometres from my home to the nearest town. (Underlined: about three kilometres)",
+          "answer": "How far is it from your home to the nearest town?",
+          "translation": "Từ nhà bạn đến thị trấn gần nhất bao xa?"
+        },
+        {
+          "id": "w1_3",
+          "type": "text_input",
+          "prompt": "3. It is about 170 km from Ho Chi Minh City to Can Tho City. (Underlined: about 170 km)",
+          "answer": "How far is it from Ho Chi Minh City to Can Tho City?",
+          "translation": "Từ Thành phố Hồ Chí Minh đến Thành phố Cần Thơ bao xa?"
+        },
+        {
+          "id": "w1_4",
+          "type": "text_input",
+          "prompt": "4. There are often traffic jams in the city centre during rush hour. (Underlined: during rush hour)",
+          "answer": "When are there often traffic jams in the city centre?",
+          "translation": "Khi nào thì thường có tắc đường ở trung tâm thành phố?"
+        },
+        {
+          "id": "w1_5",
+          "type": "text_input",
+          "prompt": "5. Trung usually rides his motorbike very carefully. (Underlined: very carefully)",
+          "answer": "How does Trung usually ride his motorbike?",
+          "translation": "Trung thường lái xe máy như thế nào?"
+        }
+      ]
+    },
+    {
+      "header": "WRITING — Part 2",
+      "instruction": "Write full sentences, using the words and phrases given.",
+      "questions": [
+        {
+          "id": "w2_1",
+          "type": "text_input",
+          "prompt": "1. – How / your close friend / go / school / ? – She / cycle / .",
+          "answer": "How does your close friend go to school? - She cycles.",
+          "translation": "– Bạn thân của bạn đi học bằng gì? – Bạn ấy đạp xe."
+        },
+        {
+          "id": "w2_2",
+          "type": "text_input",
+          "prompt": "2. Traffic jams / a problem / big cities / Viet Nam / .",
+          "answer": "Traffic jams are a problem in big cities in Viet Nam.",
+          "translation": "Ùn tắc giao thông là một vấn đề ở các thành phố lớn tại Việt Nam."
+        },
+        {
+          "id": "w2_3",
+          "type": "text_input",
+          "prompt": "3. If you / not careful / fall off / your bicycle / .",
+          "answer": "If you are not careful, you will fall off your bicycle.",
+          "translation": "Nếu bạn không cẩn thận, bạn sẽ bị ngã khỏi xe đạp."
+        },
+        {
+          "id": "w2_4",
+          "type": "text_input",
+          "prompt": "4. Before / every meal / should wash / our hands / carefully / .",
+          "answer": "Before every meal, we should wash our hands carefully.",
+          "translation": "Trước mỗi bữa ăn, chúng ta nên rửa tay cẩn thận."
+        },
+        {
+          "id": "w2_5",
+          "type": "text_input",
+          "prompt": "5. It / about 300 km / Ho Chi Minh City / Phu Quoc Island / .",
+          "answer": "It is about 300 km from Ho Chi Minh City to Phu Quoc Island.",
+          "translation": "Khoảng cách từ Thành phố Hồ Chí Minh đến Đảo Phú Quốc là khoảng 300 km."
+        }
+      ]
+    },
+    {
+      "header": "WRITING — Part 3",
+      "instruction": "Rewrite the following sentences so that their meaning stays the same, using the word given for each.",
+      "questions": [
+        {
+          "id": "w3_1",
+          "type": "text_input",
+          "prompt": "1. A train leaves for Da Nang at 5 o'clock every morning. (THERE)",
+          "answer": "There is a train leaving for Da Nang at 5 o'clock every morning.",
+          "translation": "Có một chuyến tàu khởi hành đi Đà Nẵng lúc 5 giờ mỗi sáng."
+        },
+        {
+          "id": "w3_2",
+          "type": "text_input",
+          "prompt": "2. Is it possible for us to travel to Sa Pa by air? (CAN)",
+          "answer": "Can we travel to Sa Pa by air?",
+          "translation": "Chúng ta có thể đi du lịch Sa Pa bằng đường hàng không không?"
+        },
+        {
+          "id": "w3_3",
+          "type": "text_input",
+          "prompt": "3. Our teacher is always a careful driver. (DRIVES)",
+          "answer": "Our teacher always drives carefully.",
+          "translation": "Giáo viên của chúng tôi luôn lái xe một cách cẩn thận."
+        },
+        {
+          "id": "w3_4",
+          "type": "text_input",
+          "prompt": "4. The distance from Ha Noi to Hue City is about 540 km. (It)",
+          "answer": "It is about 540 km from Ha Noi to Hue City.",
+          "translation": "Khoảng cách từ Hà Nội đến Thành phố Huế là khoảng 540 km."
+        },
+        {
+          "id": "w3_5",
+          "type": "text_input",
+          "prompt": "5. Road users should obey traffic rules strictly. (OBEYED)",
+          "answer": "Traffic rules should be obeyed strictly by road users.",
+          "translation": "Luật giao thông nên được người tham gia giao thông tuân thủ một cách nghiêm chỉnh."
+        }
+      ]
+    }
+  ]
+}
