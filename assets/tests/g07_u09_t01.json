@@ -1,0 +1,636 @@
+{
+  "title": "CLASS 7 UNIT 9 TEST 01",
+  "sections": [
+    {
+      "header": "PRONUNCIATION",
+      "instruction": "1. Find the word which has a different sound in the underlined part.",
+      "questions": [
+        {
+          "id": "p1_1",
+          "type": "mcq",
+          "prompt": "1.",
+          "options": ["[c]ozy", "[c]ostume", "dan[c]e", "[c]ountry"],
+          "answer": "dan[c]e",
+          "translation": "cozy (ấm cúng), costume (trang phục), dance (nhảy múa - âm /s/), country (đất nước). Các từ còn lại đọc là /k/."
+        },
+        {
+          "id": "p1_2",
+          "type": "mcq",
+          "prompt": "2.",
+          "options": ["Th[a]nksgiving", "H[a]lloween", "C[a]nnes", "Christm[a]s"],
+          "answer": "Christm[a]s",
+          "translation": "Thanksgiving (Lễ Tạ ơn), Halloween (Lễ hội hóa trang), Cannes (Lễ hội phim Cannes), Christmas (Giáng sinh - âm /ə/). Các từ còn lại đọc là /æ/."
+        },
+        {
+          "id": "p1_3",
+          "type": "mcq",
+          "prompt": "3.",
+          "options": ["f[e]stival", "lant[e]rn", "c[e]lebrate", "d[e]corate"],
+          "answer": "lant[e]rn",
+          "translation": "festival (lễ hội), lantern (đèn lồng - âm /ə/), celebrate (tổ chức kỷ niệm), decorate (trang trí). Các từ còn lại đọc là /e/."
+        },
+        {
+          "id": "p1_4",
+          "type": "mcq",
+          "prompt": "4.",
+          "options": ["[g]ather", "ima[g]e", "[g]ame", "to[g]ether"],
+          "answer": "ima[g]e",
+          "translation": "gather (tụ họp), image (hình ảnh - âm /dʒ/), game (trò chơi), together (cùng nhau). Các từ còn lại đọc là /ɡ/."
+        },
+        {
+          "id": "p1_5",
+          "type": "mcq",
+          "prompt": "5.",
+          "options": ["s[y]mbol", "bunn[y]", "famil[y]", "[y]ear"],
+          "answer": "[y]ear",
+          "translation": "symbol (biểu tượng), bunny (thỏ con), family (gia đình), year (năm - âm /j/). Các từ còn lại đọc là /ɪ/ hoặc /i/."
+        }
+      ]
+    },
+    {
+      "header": "PRONUNCIATION",
+      "instruction": "2. Find the word which has the different stress from the others.",
+      "questions": [
+        {
+          "id": "p2_1",
+          "type": "mcq",
+          "prompt": "1.",
+          "options": ["happen", "photo", "parade", "winner"],
+          "answer": "parade",
+          "translation": "happen (xảy ra - âm 1), photo (bức ảnh - âm 1), parade (cuộc diễu hành - âm 2), winner (người chiến thắng - âm 1)."
+        },
+        {
+          "id": "p2_2",
+          "type": "mcq",
+          "prompt": "2.",
+          "options": ["special", "lantern", "autumn", "present (v)"],
+          "answer": "present (v)",
+          "translation": "special (đặc biệt - âm 1), lantern (đèn lồng - âm 1), autumn (mùa thu - âm 1), present (v: trình bày/trao tặng - âm 2)."
+        },
+        {
+          "id": "p2_3",
+          "type": "mcq",
+          "prompt": "3.",
+          "options": ["clever", "display", "attend", "perform"],
+          "answer": "clever",
+          "translation": "clever (thông minh - âm 1), display (trưng bày/trình diễn - âm 2), attend (tham dự - âm 2), perform (biểu diễn - âm 2)."
+        },
+        {
+          "id": "p2_4",
+          "type": "mcq",
+          "prompt": "4.",
+          "options": ["season", "prepare", "carry", "lunar"],
+          "answer": "prepare",
+          "translation": "season (mùa - âm 1), prepare (chuẩn bị - âm 2), carry (mang/vác - âm 1), lunar (thuộc mặt trăng/âm lịch - âm 1)."
+        },
+        {
+          "id": "p2_5",
+          "type": "mcq",
+          "prompt": "5.",
+          "options": ["answer", "sleepy", "enjoy", "feature"],
+          "answer": "enjoy",
+          "translation": "answer (trả lời - âm 1), sleepy (buồn ngủ - âm 1), enjoy (tận hưởng - âm 2), feature (đặc trưng - âm 1)."
+        }
+      ]
+    },
+    {
+      "header": "GRAMMAR",
+      "instruction": "1. Find a mistake in each sentence and type the correct word.",
+      "questions": [
+        {
+          "id": "g1_1",
+          "type": "text_input",
+          "prompt": "1. Can (A) you watch (B) folk music performances at the (C) Russian Winter Festival last year?",
+          "answer": "Could",
+          "translation": "Năm ngoái bạn có thể xem các buổi biểu diễn nhạc dân gian tại Lễ hội Mùa đông Nga không? (Có 'last year' nên dùng quá khứ Could)."
+        },
+        {
+          "id": "g1_2",
+          "type": "text_input",
+          "prompt": "2. Did (A) they went (B) to the Tulip Festival with their (C) family?",
+          "answer": "go",
+          "translation": "Họ đã đi đến Lễ hội Hoa Tulip cùng gia đình phải không? (Sau trợ động từ 'Did' dùng động từ nguyên mẫu 'go')."
+        },
+        {
+          "id": "g1_3",
+          "type": "text_input",
+          "prompt": "3. Do (A) she carve (B) pumpkins every (C) year at Halloween?",
+          "answer": "Does",
+          "translation": "Cô ấy có khắc bí ngô mỗi năm vào dịp Halloween không? (Chủ ngữ 'she' số ít nên dùng 'Does')."
+        },
+        {
+          "id": "g1_4",
+          "type": "text_input",
+          "prompt": "4. Will (A) he asks (B) his brother to go to the (C) cinema with him?",
+          "answer": "ask",
+          "translation": "Anh ấy sẽ rủ em trai đi xem phim cùng mình chứ? (Sau 'Will' dùng động từ nguyên mẫu 'ask')."
+        },
+        {
+          "id": "g1_5",
+          "type": "text_input",
+          "prompt": "5. Are (A) they perform (B) an Indian folk dance (C) on the stage?",
+          "answer": "performing",
+          "translation": "Họ đang biểu diễn một điệu múa dân gian Ấn Độ trên sân khấu phải không? (Thì hiện tại tiếp diễn: Are + S + V-ing)."
+        }
+      ]
+    },
+    {
+      "header": "GRAMMAR",
+      "instruction": "2. Change the following sentences into Yes / No questions.",
+      "questions": [
+        {
+          "id": "g2_1",
+          "type": "text_input",
+          "prompt": "1. Last year their family went to Da Nang to enjoy the International Fireworks Festival.",
+          "answer": "Did their family go to Da Nang to enjoy the International Fireworks Festival last year?",
+          "translation": "Năm ngoái gia đình họ đã đi Đà Nẵng để thưởng thức Lễ hội Pháo hoa Quốc tế phải không?"
+        },
+        {
+          "id": "g2_2",
+          "type": "text_input",
+          "prompt": "2. They will go to the music festival next week.",
+          "answer": "Will they go to the music festival next week?",
+          "translation": "Tuần tới họ sẽ đi đến lễ hội âm nhạc phải không?"
+        },
+        {
+          "id": "g2_3",
+          "type": "text_input",
+          "prompt": "3. We can design some posters to sell food at the Mid-Autumn Festival.",
+          "answer": "Can we design some posters to sell food at the Mid-Autumn Festival?",
+          "translation": "Chúng ta có thể thiết kế một vài áp phích để bán đồ ăn vào Tết Trung thu không?"
+        },
+        {
+          "id": "g2_4",
+          "type": "text_input",
+          "prompt": "4. My mother usually cooks special food at Tet.",
+          "answer": "Does your mother usually cook special food at Tet?",
+          "translation": "Mẹ bạn có thường nấu những món ăn đặc biệt vào dịp Tết không?"
+        },
+        {
+          "id": "g2_5",
+          "type": "text_input",
+          "prompt": "5. People should behave well on the first day of the new year.",
+          "answer": "Should people behave well on the first day of the new year?",
+          "translation": "Mọi người có nên cư xử tốt vào ngày đầu tiên của năm mới không?"
+        },
+        {
+          "id": "g2_6",
+          "type": "text_input",
+          "prompt": "6. He is singing a song about the beauty of his country.",
+          "answer": "Is he singing a song about the beauty of his country?",
+          "translation": "Anh ấy đang hát một bài hát về vẻ đẹp của đất nước mình phải không?"
+        }
+      ]
+    },
+    {
+      "header": "GRAMMAR",
+      "instruction": "3. Answer the following questions (type the missing part after Yes / No).",
+      "questions": [
+        {
+          "id": "g3_1",
+          "type": "text_input",
+          "prompt": "1. Do people throw tomatoes at La Tomatina?\nYes, _______________________",
+          "answer": "they do.",
+          "translation": "Mọi người có ném cà chua ở lễ hội La Tomatina không? — Có, họ có."
+        },
+        {
+          "id": "g3_2",
+          "type": "text_input",
+          "prompt": "2. Are your children decorating pine trees in the living room?\nYes, _______________________",
+          "answer": "they are.",
+          "translation": "Các con của bạn đang trang trí cây thông trong phòng khách phải không? — Đúng, chúng đang làm vậy."
+        },
+        {
+          "id": "g3_3",
+          "type": "text_input",
+          "prompt": "3. Does she like eating gingerbread cookies?\nNo, _______________________",
+          "answer": "she doesn't.",
+          "translation": "Cô ấy có thích ăn bánh quy gừng không? — Không, cô ấy không thích."
+        },
+        {
+          "id": "g3_4",
+          "type": "text_input",
+          "prompt": "4. Is Tina going to attend an Easter party at your house?\nYes, _______________________",
+          "answer": "she is.",
+          "translation": "Tina có định tham dự bữa tiệc Lễ Phục sinh tại nhà bạn không? — Có, cô ấy có."
+        },
+        {
+          "id": "g3_5",
+          "type": "text_input",
+          "prompt": "5. Does the Rio Carnival take place every 4 years in Brazil?\nNo, _______________________",
+          "answer": "it doesn't.",
+          "translation": "Lễ hội hóa trang Rio có diễn ra 4 năm một lần ở Brazil không? — Không, không phải vậy."
+        }
+      ]
+    },
+    {
+      "header": "GRAMMAR",
+      "instruction": "4. Provide the correct tense form of the verbs.",
+      "questions": [
+        {
+          "id": "g4_1",
+          "type": "text_input",
+          "prompt": "1. ____________________ (your mom / buy) you a new comic book last night?",
+          "answer": "Did your mom buy",
+          "translation": "Tối qua mẹ bạn có mua cho bạn một cuốn truyện tranh mới không?"
+        },
+        {
+          "id": "g4_2",
+          "type": "text_input",
+          "prompt": "2. ____________________ (she / have) a car accident yesterday afternoon?",
+          "answer": "Did she have",
+          "translation": "Chiều hôm qua cô ấy có bị tai nạn ô tô không?"
+        },
+        {
+          "id": "g4_3",
+          "type": "text_input",
+          "prompt": "3. ____________________ (you / spend) much free time on computer games?",
+          "answer": "Do you spend",
+          "translation": "Bạn có dành nhiều thời gian rảnh cho trò chơi máy tính không?"
+        },
+        {
+          "id": "g4_4",
+          "type": "text_input",
+          "prompt": "4. ____________________ (he / listen / sometimes) to rock music?",
+          "answer": "Does he sometimes listen",
+          "translation": "Anh ấy có thỉnh thoảng nghe nhạc rock không?"
+        },
+        {
+          "id": "g4_5",
+          "type": "text_input",
+          "prompt": "5. ____________________ (she / graduate) from high school in 2000?",
+          "answer": "Did she graduate",
+          "translation": "Cô ấy có tốt nghiệp trung học phổ thông vào năm 2000 không?"
+        }
+      ]
+    },
+    {
+      "header": "VOCABULARY AND READING",
+      "instruction": "1. Choose the correct answers.",
+      "questions": [
+        {
+          "id": "v1_1",
+          "type": "mcq",
+          "prompt": "1. In the Samba Festival, people wear __________ playing samba music and dancing.",
+          "options": ["costumes", "glasses", "dresses", "shoes"],
+          "answer": "costumes",
+          "translation": "Trong Lễ hội Samba, mọi người mặc trang phục hóa trang để chơi nhạc samba và nhảy múa."
+        },
+        {
+          "id": "v1_2",
+          "type": "mcq",
+          "prompt": "2. At many festivals, people __________ through streets singing and dancing.",
+          "options": ["march", "parade", "drive", "run"],
+          "answer": "parade",
+          "translation": "Tại nhiều lễ hội, mọi người diễu hành qua các con phố, vừa hát vừa nhảy múa."
+        },
+        {
+          "id": "v1_3",
+          "type": "mcq",
+          "prompt": "3. Lim Festival is a __________ festival held on the 12th or 13th day of the first lunar month.",
+          "options": ["traditions", "tradition", "traditionally", "traditional"],
+          "answer": "traditional",
+          "translation": "Hội Lim là một lễ hội truyền thống được tổ chức vào ngày 12 hoặc 13 tháng Giêng âm lịch."
+        },
+        {
+          "id": "v1_4",
+          "type": "mcq",
+          "prompt": "4. On Thanksgiving day, family members and friends gather to have a __________.",
+          "options": ["talk", "costume", "show", "feast"],
+          "answer": "feast",
+          "translation": "Vào ngày Lễ Tạ ơn, các thành viên trong gia đình và bạn bè tụ họp để cùng ăn một bữa tiệc lớn."
+        },
+        {
+          "id": "v1_5",
+          "type": "mcq",
+          "prompt": "5. On the __________ occasions, people like to wear traditional clothes.",
+          "options": ["festival", "festivity", "festive", "festivals"],
+          "answer": "festive",
+          "translation": "Vào những dịp lễ hội, mọi người thích mặc trang phục truyền thống."
+        },
+        {
+          "id": "v1_6",
+          "type": "mcq",
+          "prompt": "6. Thanksgiving is a __________ of the close family and friends in our lives and the fall harvest.",
+          "options": ["celebrities", "celebratory", "celebrate", "celebration"],
+          "answer": "celebration",
+          "translation": "Lễ Tạ ơn là dịp kỷ niệm dành cho gia đình, bạn bè thân thiết trong cuộc sống và vụ thu hoạch mùa thu."
+        },
+        {
+          "id": "v1_7",
+          "type": "mcq",
+          "prompt": "7. __________ The National Music Festival 2022 start in the Central Highlands province of Dak Lak in Viet Nam last March?",
+          "options": ["Was", "Did", "Does", "Is"],
+          "answer": "Did",
+          "translation": "Liên hoan Âm nhạc Toàn quốc 2022 có bắt đầu tại tỉnh Đắk Lắk ở Tây Nguyên Việt Nam vào tháng 3 năm ngoái không?"
+        },
+        {
+          "id": "v1_8",
+          "type": "mcq",
+          "prompt": "8. What do you usually do __________ New Year’s Eve?",
+          "options": ["in", "at", "on", "by"],
+          "answer": "on",
+          "translation": "Bạn thường làm gì vào đêm Giao thừa?"
+        },
+        {
+          "id": "v1_9",
+          "type": "mcq",
+          "prompt": "9. People usually come back home __________ Tet.",
+          "options": ["during", "on", "in", "at"],
+          "answer": "during",
+          "translation": "Mọi người thường trở về nhà trong dịp Tết."
+        },
+        {
+          "id": "v1_10",
+          "type": "mcq",
+          "prompt": "10. Why do we __________ pumpkins on Halloween?",
+          "options": ["carve", "draw", "chop", "slice"],
+          "answer": "carve",
+          "translation": "Tại sao chúng ta lại khắc bí ngô vào dịp Halloween?"
+        },
+        {
+          "id": "v1_11",
+          "type": "mcq",
+          "prompt": "11. On New Year's Eve, we go to Hoan Kiem Lake to watch the fireworks ______.",
+          "options": ["exhibition", "display", "event"],
+          "answer": "display",
+          "translation": "Vào đêm Giao thừa, chúng tôi đi đến Hồ Hoàn Kiếm để xem màn trình diễn pháo hoa."
+        },
+        {
+          "id": "v1_12",
+          "type": "mcq",
+          "prompt": "12. Look at the dancers. They are performing a Dutch ______.",
+          "options": ["folk dance", "folk song", "folk festival"],
+          "answer": "folk dance",
+          "translation": "Hãy nhìn các vũ công kìa. Họ đang biểu diễn một điệu múa dân gian Hà Lan."
+        },
+        {
+          "id": "v1_13",
+          "type": "mcq",
+          "prompt": "13. On ______, children wear costumes and go trick-or-treating.",
+          "options": ["Easter", "Thanksgiving", "Halloween"],
+          "answer": "Halloween",
+          "translation": "Vào dịp Halloween, trẻ em mặc trang phục hóa trang và đi xin kẹo (cho kẹo hay bị ghẹo)."
+        },
+        {
+          "id": "v1_14",
+          "type": "mcq",
+          "prompt": "14. Did he get the Best Actor Award at the ______ last year?",
+          "options": ["Cannes Film Festival", "Christmas", "Easter"],
+          "answer": "Cannes Film Festival",
+          "translation": "Năm ngoái anh ấy có nhận được giải Nam diễn viên xuất sắc nhất tại Liên hoan phim Cannes không?"
+        },
+        {
+          "id": "v1_15",
+          "type": "mcq",
+          "prompt": "15. She wore a beautiful ______ in the school play.",
+          "options": ["clothes", "feast", "costume"],
+          "answer": "costume",
+          "translation": "Cô ấy đã mặc một bộ trang phục biểu diễn rất đẹp trong vở kịch của trường."
+        }
+      ]
+    },
+    {
+      "header": "VOCABULARY AND READING",
+      "instruction": "2. Choose the correct answer A, B, or C to fill in each blank in the following passage.",
+      "passage": "The Edinburgh Festival is the biggest arts festival in the world. (1) ______ August, thousands of people come to the city to join the festival. It (2) ______ for three weeks and has a lot of activities. People enjoy music and dance performances in the streets (3) ______ early morning until late at night. They also see artists painting pictures in the streets. One of (4) ______ most interesting parts of the festival is ‘Fringe’. Here people enjoy comedy shows by students in small halls and cafés. At this festival, tourists also have a chance to (5) ______ new films, plays and listen to famous musicians playing great music. Although it is the world's largest arts festival, its tickets (6) ______ quite cheap. This is one of the reasons why it attracts so many people every year.",
+      "passageBilingual": [
+        {
+          "en": "The Edinburgh Festival is the biggest arts festival in the world.",
+          "vi": "Lễ hội Edinburgh là lễ hội nghệ thuật lớn nhất trên thế giới."
+        },
+        {
+          "en": "(1) Every August, thousands of people come to the city to join the festival.",
+          "vi": "Vào mỗi tháng Tám, hàng nghìn người đến thành phố để tham gia lễ hội."
+        },
+        {
+          "en": "It (2) lasts for three weeks and has a lot of activities.",
+          "vi": "Lễ hội kéo dài trong ba tuần và có rất nhiều hoạt động."
+        },
+        {
+          "en": "People enjoy music and dance performances in the streets (3) from early morning until late at night.",
+          "vi": "Mọi người thưởng thức các buổi biểu diễn âm nhạc và khiêu vũ trên đường phố từ sáng sớm cho đến tối muộn."
+        },
+        {
+          "en": "They also see artists painting pictures in the streets.",
+          "vi": "Họ cũng thấy các nghệ sĩ vẽ tranh trên đường phố."
+        },
+        {
+          "en": "One of (4) the most interesting parts of the festival is ‘Fringe’.",
+          "vi": "Một trong những phần thú vị nhất của lễ hội là ‘Fringe’."
+        },
+        {
+          "en": "Here people enjoy comedy shows by students in small halls and cafés.",
+          "vi": "Tại đây, mọi người thưởng thức các chương trình hài kịch do sinh viên biểu diễn trong các hội trường nhỏ và quán cà phê."
+        },
+        {
+          "en": "At this festival, tourists also have a chance to (5) see new films, plays and listen to famous musicians playing great music.",
+          "vi": "Tại lễ hội này, du khách cũng có cơ hội xem các bộ phim mới, vở kịch và lắng nghe các nhạc sĩ nổi tiếng chơi những bản nhạc tuyệt vời."
+        },
+        {
+          "en": "Although it is the world's largest arts festival, its tickets (6) are quite cheap.",
+          "vi": "Mặc dù là lễ hội nghệ thuật lớn nhất thế giới, nhưng vé của nó lại khá rẻ."
+        },
+        {
+          "en": "This is one of the reasons why it attracts so many people every year.",
+          "vi": "Đây là một trong những lý do tại sao lễ hội thu hút rất nhiều người mỗi năm."
+        }
+      ],
+      "questions": [
+        {
+          "id": "v2_1",
+          "type": "mcq",
+          "prompt": "1.",
+          "options": ["On", "At", "Every"],
+          "answer": "Every",
+          "translation": "Vào mỗi tháng Tám (Every August), hàng nghìn người đến thành phố để tham gia lễ hội."
+        },
+        {
+          "id": "v2_2",
+          "type": "mcq",
+          "prompt": "2.",
+          "options": ["goes", "lasts", "ends"],
+          "answer": "lasts",
+          "translation": "Lễ hội kéo dài (lasts) trong ba tuần và có rất nhiều hoạt động."
+        },
+        {
+          "id": "v2_3",
+          "type": "mcq",
+          "prompt": "3.",
+          "options": ["in", "from", "between"],
+          "answer": "from",
+          "translation": "Mọi người thưởng thức các buổi biểu diễn âm nhạc và khiêu vũ trên đường phố từ (from) sáng sớm đến tối muộn."
+        },
+        {
+          "id": "v2_4",
+          "type": "mcq",
+          "prompt": "4.",
+          "options": ["the", "a", "much"],
+          "answer": "the",
+          "translation": "Một trong những phần thú vị nhất (the most interesting) của lễ hội là 'Fringe'."
+        },
+        {
+          "id": "v2_5",
+          "type": "mcq",
+          "prompt": "5.",
+          "options": ["learn", "join", "see"],
+          "answer": "see",
+          "translation": "Tại lễ hội này, du khách cũng có cơ hội xem (see) các bộ phim mới, vở kịch và nghe các nhạc sĩ nổi tiếng chơi nhạc."
+        },
+        {
+          "id": "v2_6",
+          "type": "mcq",
+          "prompt": "6.",
+          "options": ["are", "be", "will"],
+          "answer": "are",
+          "translation": "Mặc dù là lễ hội nghệ thuật lớn nhất thế giới nhưng vé của nó lại (are) khá rẻ."
+        }
+      ]
+    },
+    {
+      "header": "READING COMPREHENSION",
+      "instruction": "3. Read the conversation again. Who did the following activities? Tick (✓) the correct column. Sometimes you need to tick both.",
+      "passage": "A Tulip Festival\nMark and Trang: Good afternoon, Ms Hoa.\nMs Hoa: Oh, hi. Come in.\nTrang: Wow! This is a nice cozy room, Ms Hoa. I like the photos on the wall. I can see you among all those tulips. Where did you take the photos?\nMs Hoa: I took them at the Tulip Festival in Australia last September.\nMark: Really? I went to a tulip festival two years ago but it was in the Netherlands. It was the Dutch Tulip Festival.\nTrang: What did you do at the festival, Ms Hoa?\nMs Hoa: I watched Dutch folk dances. The dancers wore traditional costumes. I also got a chance to try some delicious Dutch food and drinks. What about you, Mark?\nMark: I watched folk dances too, but there wasn’t any food or drinks. I also saw beautiful tulip floats at a parade.\nTrang: Do they hold the festival every year in Australia?\nMs Hoa: Yes, they do.",
+      "passageBilingual": [
+        {
+          "en": "Mark and Trang: Good afternoon, Ms Hoa.",
+          "vi": "Mark và Trang: Chào buổi chiều cô Hoa ạ."
+        },
+        {
+          "en": "Ms Hoa: Oh, hi. Come in.",
+          "vi": "Cô Hoa: Ồ, chào hai em. Vào nhà đi."
+        },
+        {
+          "en": "Trang: Wow! This is a nice cozy room, Ms Hoa.",
+          "vi": "Trang: Chà! Căn phòng này thật đẹp và ấm cúng quá cô Hoa ơi."
+        },
+        {
+          "en": "I like the photos on the wall. I can see you among all those tulips. Where did you take the photos?",
+          "vi": "Em thích những bức ảnh trên tường. Em có thể thấy cô giữa tất cả những bông hoa tulip đó. Cô đã chụp những bức ảnh đó ở đâu vậy ạ?"
+        },
+        {
+          "en": "Ms Hoa: I took them at the Tulip Festival in Australia last September.",
+          "vi": "Cô Hoa: Cô đã chụp chúng tại Lễ hội Hoa Tulip ở Úc vào tháng Chín năm ngoái."
+        },
+        {
+          "en": "Mark: Really? I went to a tulip festival two years ago but it was in the Netherlands. It was the Dutch Tulip Festival.",
+          "vi": "Mark: Thật sao ạ? Hai năm trước em cũng đã đi một lễ hội hoa tulip nhưng là ở Hà Lan. Đó là Lễ hội Hoa Tulip Hà Lan."
+        },
+        {
+          "en": "Trang: What did you do at the festival, Ms Hoa?",
+          "vi": "Trang: Cô đã làm gì ở lễ hội đó vậy cô Hoa?"
+        },
+        {
+          "en": "Ms Hoa: I watched Dutch folk dances. The dancers wore traditional costumes.",
+          "vi": "Cô Hoa: Cô đã xem múa dân gian Hà Lan. Các vũ công mặc trang phục truyền thống."
+        },
+        {
+          "en": "I also got a chance to try some delicious Dutch food and drinks. What about you, Mark?",
+          "vi": "Cô cũng có cơ hội thử một số món ăn và đồ uống rất ngon của Hà Lan. Còn em thì sao, Mark?"
+        },
+        {
+          "en": "Mark: I watched folk dances too, but there wasn’t any food or drinks. I also saw beautiful tulip floats at a parade.",
+          "vi": "Mark: Em cũng xem múa dân gian, nhưng ở đó không có đồ ăn hay thức uống nào cả. Em cũng đã thấy những chiếc xe diễu hành hoa tulip rất đẹp trong một cuộc diễu hành."
+        },
+        {
+          "en": "Trang: Do they hold the festival every year in Australia?",
+          "vi": "Trang: Họ có tổ chức lễ hội này mỗi năm ở Úc không ạ?"
+        },
+        {
+          "en": "Ms Hoa: Yes, they do.",
+          "vi": "Cô Hoa: Có, họ tổ chức hàng năm em ạ."
+        }
+      ],
+      "questions": [
+        {
+          "id": "r3_1",
+          "type": "checkbox_row",
+          "prompt": "1. went to the Tulip Festival in Australia",
+          "columns": ["Ms Hoa", "Mark"],
+          "answers": ["Ms Hoa"],
+          "translation": "Đã đi đến Lễ hội Hoa Tulip ở Úc → Cô Hoa (Ms Hoa)."
+        },
+        {
+          "id": "r3_2",
+          "type": "checkbox_row",
+          "prompt": "2. went to the Tulip Festival in the Netherlands",
+          "columns": ["Ms Hoa", "Mark"],
+          "answers": ["Mark"],
+          "translation": "Đã đi đến Lễ hội Hoa Tulip ở Hà Lan → Mark."
+        },
+        {
+          "id": "r3_3",
+          "type": "checkbox_row",
+          "prompt": "3. tried Dutch food and drinks",
+          "columns": ["Ms Hoa", "Mark"],
+          "answers": ["Ms Hoa"],
+          "translation": "Đã thử đồ ăn và thức uống của Hà Lan → Cô Hoa (Ms Hoa)."
+        },
+        {
+          "id": "r3_4",
+          "type": "checkbox_row",
+          "prompt": "4. watched traditional Dutch dancing",
+          "columns": ["Ms Hoa", "Mark"],
+          "answers": ["Ms Hoa", "Mark"],
+          "translation": "Đã xem điệu múa dân gian truyền thống Hà Lan → Cả Cô Hoa và Mark."
+        },
+        {
+          "id": "r3_5",
+          "type": "checkbox_row",
+          "prompt": "5. saw tulip floats",
+          "columns": ["Ms Hoa", "Mark"],
+          "answers": ["Mark"],
+          "translation": "Đã xem những chiếc xe diễu hành hoa tulip → Mark."
+        }
+      ]
+    },
+    {
+      "header": "WRITING",
+      "instruction": "1. Make sentences, using the words and phrases given. You can change the words and phrases or add necessary words.",
+      "questions": [
+        {
+          "id": "w1_1",
+          "type": "text_input",
+          "prompt": "1. Easter / important / Christian / festival / and / holiday.",
+          "answer": "Easter is an important Christian festival and holiday.",
+          "translation": "Lễ Phục sinh là một lễ hội và ngày lễ quan trọng của Cơ Đốc giáo."
+        },
+        {
+          "id": "w1_2",
+          "type": "text_input",
+          "prompt": "2. People / celebrate / it / around / world / between / 22nd March / 25th April.",
+          "answer": "People celebrate it around the world between 22nd March and 25th April.",
+          "translation": "Mọi người trên khắp thế giới tổ chức lễ này từ ngày 22 tháng 3 đến ngày 25 tháng 4."
+        },
+        {
+          "id": "w1_3",
+          "type": "text_input",
+          "prompt": "3. People / give / chocolate eggs / friends / and / family.",
+          "answer": "People give chocolate eggs to their friends and family.",
+          "translation": "Mọi người tặng trứng sô-cô-la cho bạn bè và gia đình của họ."
+        },
+        {
+          "id": "w1_4",
+          "type": "text_input",
+          "prompt": "4. They / also / organise / egg hunt / children.",
+          "answer": "They also organise egg hunts for children.",
+          "translation": "Họ cũng tổ chức các trò chơi săn trứng cho trẻ em."
+        },
+        {
+          "id": "w1_5",
+          "type": "text_input",
+          "prompt": "5. People / go / church / and / have / special / family meal.",
+          "answer": "People go to church and have a special family meal.",
+          "translation": "Mọi người đi nhà thờ và có một bữa ăn gia đình đặc biệt."
+        },
+        {
+          "id": "w1_6",
+          "type": "text_input",
+          "prompt": "6. Each year / shop / sell / million / of / chocolate / Easter bunnies.",
+          "answer": "Each year shops sell millions of chocolate Easter bunnies.",
+          "translation": "Mỗi năm các cửa hàng bán ra hàng triệu chú thỏ Phục sinh bằng sô-cô-la."
+        }
+      ]
+    }
+  ]
+}
