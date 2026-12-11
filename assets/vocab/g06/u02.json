@@ -1,1 +1,387 @@
+[
+  {
+    "word": "Already",
+    "phonetic": "/ɔːlˈre.di/",
+    "pos": "(adv)",
+    "meaning": "rồi"
+  },
+  {
+    "word": "Anywhere",
+    "phonetic": "/ˈen.i.weə(r)/",
+    "pos": "(adv)",
+    "meaning": "ở bất cứ đâu"
+  },
+  {
+    "word": "Barbecue",
+    "phonetic": "/ˈbɑː.bɪ.kjuː/",
+    "pos": "(n)",
+    "meaning": "tiệc nướng"
+  },
+  {
+    "word": "Behind",
+    "phonetic": "/bɪˈhaɪnd/",
+    "pos": "(prep)",
+    "meaning": "phía sau"
+  },
+  {
+    "word": "Between A and B",
+    "phonetic": "/bɪˈtwiːn eɪ ənd biː/",
+    "pos": "(prep.phr)",
+    "meaning": "ở giữa A và B"
+  },
+  {
+    "word": "Bookshelf",
+    "phonetic": "/ˈbʊk.ʃelf/",
+    "pos": "(n)",
+    "meaning": "giá sách"
+  },
+  {
+    "word": "Bowl",
+    "phonetic": "/bəʊl/",
+    "pos": "(n)",
+    "meaning": "cái bát",
+    "subItems": [
+      {
+        "word": "Dirty bowl",
+        "phonetic": "/ˈdɜː.ti bəʊl/",
+        "pos": "(n.phr)",
+        "meaning": "cái bát bẩn"
+      }
+    ]
+  },
+  {
+    "word": "Cap",
+    "phonetic": "/kæp/",
+    "pos": "(n)",
+    "meaning": "mũ lưỡi trai"
+  },
+  {
+    "word": "Chest of drawers",
+    "phonetic": "/ˌtʃest əv ˈdrɔːz/",
+    "pos": "(n)",
+    "meaning": "tủ ngăn kéo"
+  },
+  {
+    "word": "Chopstick",
+    "phonetic": "/ˈtʃɒp.stɪk/",
+    "pos": "(n)",
+    "meaning": "chiếc đũa"
+  },
+  {
+    "word": "Clothes",
+    "phonetic": "/kləʊðz/",
+    "pos": "(n)",
+    "meaning": "quần áo"
+  },
+  {
+    "word": "Coffee shop",
+    "phonetic": "/ˈkɒf.i ʃɒp/",
+    "pos": "(n.phr)",
+    "meaning": "quán cà phê"
+  },
+  {
+    "word": "Comfortable",
+    "phonetic": "/ˈkʌmf.tə.bəl/",
+    "pos": "(adj)",
+    "meaning": "thoải mái"
+  },
+  {
+    "word": "Cooker",
+    "phonetic": "/ˈkʊk.ə(r)/",
+    "pos": "(n)",
+    "meaning": "bếp nấu"
+  },
+  {
+    "word": "Country house",
+    "phonetic": "/ˈkʌn.tri haʊs/",
+    "pos": "(n.phr)",
+    "meaning": "nhà ở nông thôn"
+  },
+  {
+    "word": "Cousin",
+    "phonetic": "/ˈkʌ.zən/",
+    "pos": "(n)",
+    "meaning": "anh/chị/em họ"
+  },
+  {
+    "word": "Cozy",
+    "phonetic": "/ˈkəʊ.zi/",
+    "pos": "(adj)",
+    "meaning": "ấm cúng"
+  },
+  {
+    "word": "Cupboard",
+    "phonetic": "/ˈkʌ.bəd/",
+    "pos": "(n)",
+    "meaning": "tủ bếp; tủ đựng đồ"
+  },
+  {
+    "word": "Dining table",
+    "phonetic": "/ˈdaɪ.nɪŋ ˌteɪ.bəl/",
+    "pos": "(n.phr)",
+    "meaning": "bàn ăn"
+  },
+  {
+    "word": "Dirty",
+    "phonetic": "/ˈdɜː.ti/",
+    "pos": "(adj)",
+    "meaning": "bẩn"
+  },
+  {
+    "word": "Dishwasher",
+    "phonetic": "/ˈdɪʃˌwɒ.ʃə(r)/",
+    "pos": "(n)",
+    "meaning": "máy rửa bát"
+  },
+  {
+    "word": "Find",
+    "phonetic": "/faɪnd/",
+    "pos": "(v)",
+    "meaning": "tìm thấy"
+  },
+  {
+    "word": "Flat",
+    "phonetic": "/flæt/",
+    "pos": "(n)",
+    "meaning": "căn hộ"
+  },
+  {
+    "word": "Fridge",
+    "phonetic": "/frɪdʒ/",
+    "pos": "(n)",
+    "meaning": "tủ lạnh"
+  },
+  {
+    "word": "Gallery",
+    "phonetic": "/ˈɡæ.lə.ri/",
+    "pos": "(n)",
+    "meaning": "phòng trưng bày",
+    "subItems": [
+      {
+        "word": "Art gallery",
+        "phonetic": "/ɑːt ˈɡæ.lə.ri/",
+        "pos": "(n.phr)",
+        "meaning": "phòng trưng bày nghệ thuật"
+      }
+    ]
+  },
+  {
+    "word": "Give",
+    "phonetic": "/ɡɪv/",
+    "pos": "(v)",
+    "meaning": "cho; tặng"
+  },
+  {
+    "word": "Glasses",
+    "phonetic": "/ˈɡlɑː.sɪz/",
+    "pos": "(n)",
+    "meaning": "kính (đeo mắt)"
+  },
+  {
+    "word": "Have to",
+    "phonetic": "/hæv tu/",
+    "pos": "(modal v)",
+    "meaning": "phải",
+    "subItems": [
+      {
+        "word": "Has to",
+        "phonetic": "/hæz tu/",
+        "pos": "(modal v)",
+        "meaning": "phải"
+      }
+    ]
+  },
+  {
+    "word": "Honey",
+    "phonetic": "/ˈhʌ.ni/",
+    "pos": "(n)",
+    "meaning": "anh yêu; em yêu (cách gọi thân mật)"
+  },
+  {
+    "word": "How about + V-ing",
+    "phonetic": "/haʊ əˈbaʊt/",
+    "pos": "(structure)",
+    "meaning": "còn về việc... thì sao?"
+  },
+  {
+    "word": "In front of",
+    "phonetic": "/ɪn frʌnt əv/",
+    "pos": "(prep.phr)",
+    "meaning": "ở phía trước"
+  },
+  {
+    "word": "Instead of",
+    "phonetic": "/ɪnˈsted əv/",
+    "pos": "(prep)",
+    "meaning": "thay vì"
+  },
+  {
+    "word": "Join",
+    "phonetic": "/dʒɔɪn/",
+    "pos": "(v)",
+    "meaning": "tham gia"
+  },
+  {
+    "word": "Let's + V",
+    "phonetic": "/lets/",
+    "pos": "(structure)",
+    "meaning": "chúng ta hãy..."
+  },
+  {
+    "word": "Messy",
+    "phonetic": "/ˈme.si/",
+    "pos": "(adj)",
+    "meaning": "bừa bộn"
+  },
+  {
+    "word": "Microwave",
+    "phonetic": "/ˈmaɪ.krə.weɪv/",
+    "pos": "(n)",
+    "meaning": "lò vi sóng"
+  },
+  {
+    "word": "Move",
+    "phonetic": "/muːv/",
+    "pos": "(v)",
+    "meaning": "chuyển; di chuyển"
+  },
+  {
+    "word": "Next to",
+    "phonetic": "/nekst tu/",
+    "pos": "(prep.phr)",
+    "meaning": "ở bên cạnh"
+  },
+  {
+    "word": "Plant",
+    "phonetic": "/plɑːnt/",
+    "pos": "(n)",
+    "meaning": "cây"
+  },
+  {
+    "word": "Poster",
+    "phonetic": "/ˈpəʊ.stə(r)/",
+    "pos": "(n)",
+    "meaning": "áp phích"
+  },
+  {
+    "word": "Sell",
+    "phonetic": "/sel/",
+    "pos": "(v)",
+    "meaning": "bán"
+  },
+  {
+    "word": "Shall",
+    "phonetic": "/ʃæl/",
+    "pos": "(modal v)",
+    "meaning": "sẽ; dùng để đề nghị"
+  },
+  {
+    "word": "Singer",
+    "phonetic": "/ˈsɪŋ.ə(r)/",
+    "pos": "(n)",
+    "meaning": "ca sĩ",
+    "subItems": [
+      {
+        "word": "Famous singer",
+        "phonetic": "/ˈfeɪ.məs ˈsɪŋ.ə(r)/",
+        "pos": "(n.phr)",
+        "meaning": "ca sĩ nổi tiếng"
+      }
+    ]
+  },
+  {
+    "word": "Sink",
+    "phonetic": "/sɪŋk/",
+    "pos": "(n)",
+    "meaning": "bồn rửa"
+  },
+  {
+    "word": "Stilt house",
+    "phonetic": "/stɪlt haʊs/",
+    "pos": "(n.phr)",
+    "meaning": "nhà sàn"
+  },
+  {
+    "word": "Suggest",
+    "phonetic": "/səˈdʒest/",
+    "pos": "(v)",
+    "meaning": "đề nghị; gợi ý"
+  },
+  {
+    "word": "Take",
+    "phonetic": "/teɪk/",
+    "pos": "(v)",
+    "meaning": "đi (bằng phương tiện)",
+    "subItems": [
+      {
+        "word": "Take a train",
+        "phonetic": "/teɪk ə treɪn/",
+        "pos": "(v.phr)",
+        "meaning": "đi tàu hỏa"
+      }
+    ]
+  },
+  {
+    "word": "There is / There are",
+    "phonetic": "/ðeər ɪz / ðeər ə(r)/",
+    "pos": "(structure)",
+    "meaning": "có"
+  },
+  {
+    "word": "Town house",
+    "phonetic": "/taʊn haʊs/",
+    "pos": "(n.phr)",
+    "meaning": "nhà phố"
+  },
+  {
+    "word": "Under",
+    "phonetic": "/ˈʌn.də(r)/",
+    "pos": "(prep)",
+    "meaning": "ở dưới"
+  },
+  {
+    "word": "Untidy",
+    "phonetic": "/ʌnˈtaɪ.di/",
+    "pos": "(adj)",
+    "meaning": "bừa bộn; không gọn gàng"
+  },
+  {
+    "word": "Villa",
+    "phonetic": "/ˈvɪ.lə/",
+    "pos": "(n)",
+    "meaning": "biệt thự"
+  },
+  {
+    "word": "Wall",
+    "phonetic": "/wɔːl/",
+    "pos": "(n)",
+    "meaning": "bức tường",
+    "subItems": [
+      {
+        "word": "On the wall",
+        "phonetic": "/ɒn ðə wɔːl/",
+        "pos": "(prep.phr)",
+        "meaning": "trên tường"
+      }
+    ]
+  },
+  {
+    "word": "Wardrobe",
+    "phonetic": "/ˈwɔː.drəʊb/",
+    "pos": "(n)",
+    "meaning": "tủ quần áo"
+  },
+  {
+    "word": "Why don't we + Vo?",
+    "phonetic": "/waɪ dəʊnt wiː/",
+    "pos": "(structure)",
+    "meaning": "tại sao chúng ta không...?"
+  },
+  {
+    "word": "Would you like to + Vo?",
+    "phonetic": "/wʊd ju laɪk tə/",
+    "pos": "(structure)",
+    "meaning": "bạn có muốn... không?"
+  }
+]
 
