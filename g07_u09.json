@@ -1,0 +1,500 @@
+[
+  {
+    "lesson": 1,
+    "word": "Ac[c]iden[t]",
+    "phonetic": "/ˈæk.sɪ.dənt/",
+    "pos": "(n.)",
+    "meaning": "tai nạn"
+  },
+  {
+    "lesson": 1,
+    "word": "[A]mong",
+    "phonetic": "/əˈmʌŋ/",
+    "pos": "(prep.)",
+    "meaning": "ở giữa (nhiều người/vật)"
+  },
+  {
+    "lesson": 1,
+    "word": "A[ttend]",
+    "phonetic": "/əˈtend/",
+    "pos": "(v.)",
+    "meaning": "tham dự"
+  },
+  {
+    "lesson": 1,
+    "word": "A[ttrac]t",
+    "phonetic": "/əˈtrækt/",
+    "pos": "(v.)",
+    "meaning": "thu hút",
+    "subItems": [
+      {
+        "word": "A[ttrac]tion",
+        "phonetic": "/əˈtræk.ʃən/",
+        "pos": "(n.)",
+        "meaning": "sự thu hút, điểm thu hút"
+      }
+    ]
+  },
+  {
+    "lesson": 1,
+    "word": "Be[ha]ve",
+    "phonetic": "/bɪˈheɪv/",
+    "pos": "(v.)",
+    "meaning": "cư xử"
+  },
+  {
+    "lesson": 1,
+    "word": "Bun[ny]",
+    "phonetic": "/ˈbʌ.ni/",
+    "pos": "(n.)",
+    "meaning": "chú thỏ",
+    "subItems": [
+      {
+        "word": "Cho[co]la[te] Ea[ster] bun[ni]es",
+        "phonetic": "/ˈtʃɒk.lət ˈiː.stər ˈbʌ.niz/",
+        "pos": "(n. phr.)",
+        "meaning": "những chú thỏ Phục sinh bằng sô-cô-la"
+      }
+    ]
+  },
+  {
+    "lesson": 1,
+    "word": "Can[nes]",
+    "phonetic": "/kæn/",
+    "pos": "(n.)",
+    "meaning": "thành phố Cannes",
+    "subItems": [
+      {
+        "word": "Cannes Film Fes[ti]val",
+        "phonetic": "/kæn fɪlm ˈfe.stɪ.vəl/",
+        "pos": "(n. phr.)",
+        "meaning": "Liên hoan phim Cannes"
+      }
+    ]
+  },
+  {
+    "lesson": 1,
+    "word": "Car[ni]val",
+    "phonetic": "/ˈkɑː.nɪ.vəl/",
+    "pos": "(n.)",
+    "meaning": "lễ hội hóa trang"
+  },
+  {
+    "lesson": 1,
+    "word": "Car[ve]",
+    "phonetic": "/kɑːv/",
+    "pos": "(v.)",
+    "meaning": "khắc, chạm trổ"
+  },
+  {
+    "lesson": 1,
+    "word": "Ce[le]bra[te]",
+    "phonetic": "/ˈse.lɪ.breɪt/",
+    "pos": "(v.)",
+    "meaning": "tổ chức, ăn mừng",
+    "subItems": [
+      {
+        "word": "Ce[le]bra[tion]",
+        "phonetic": "/ˌse.lɪˈbreɪ.ʃən/",
+        "pos": "(n.)",
+        "meaning": "lễ kỷ niệm, sự ăn mừng"
+      }
+    ]
+  },
+  {
+    "lesson": 1,
+    "word": "Ce[leb]rity",
+    "phonetic": "/səˈle.brə.ti/",
+    "pos": "(n.)",
+    "meaning": "người nổi tiếng",
+    "subItems": [
+      {
+        "word": "Ce[le]bra[to]ry",
+        "phonetic": "/ˌse.lɪˈbreɪ.tə.ri/",
+        "pos": "(adj.)",
+        "meaning": "mang tính kỷ niệm, chúc mừng"
+      }
+    ]
+  },
+  {
+    "lesson": 1,
+    "word": "Cen[tral] High[lands]",
+    "phonetic": "/ˈsen.trəl ˈhaɪ.ləndz/",
+    "pos": "(n. phr.)",
+    "meaning": "Tây Nguyên"
+  },
+  {
+    "lesson": 1,
+    "word": "Church",
+    "phonetic": "/tʃɜːtʃ/",
+    "pos": "(n.)",
+    "meaning": "nhà thờ"
+  },
+  {
+    "lesson": 1,
+    "word": "[Co]mic book",
+    "phonetic": "/ˈkɒ.mɪk bʊk/",
+    "pos": "(n. phr.)",
+    "meaning": "truyện tranh"
+  },
+  {
+    "lesson": 1,
+    "word": "[Cos]tume",
+    "phonetic": "/ˈkɒs.tjuːm/",
+    "pos": "(n.)",
+    "meaning": "trang phục (hóa trang, biểu diễn)"
+  },
+  {
+    "lesson": 1,
+    "word": "[Co]zy",
+    "phonetic": "/ˈkəʊ.zi/",
+    "pos": "(adj.)",
+    "meaning": "ấm cúng",
+    "subItems": [
+      {
+        "word": "[Co]zy room",
+        "phonetic": "/ˈkəʊ.zi ruːm/",
+        "pos": "(n. phr.)",
+        "meaning": "căn phòng ấm cúng"
+      }
+    ]
+  },
+  {
+    "lesson": 1,
+    "word": "De[cor]ate",
+    "phonetic": "/ˈde.kə.reɪt/",
+    "pos": "(v.)",
+    "meaning": "trang trí",
+    "subItems": [
+      {
+        "word": "De[cor]a[tion]",
+        "phonetic": "/ˌde.kəˈreɪ.ʃən/",
+        "pos": "(n.)",
+        "meaning": "sự trang trí, đồ trang trí"
+      }
+    ]
+  },
+  {
+    "lesson": 1,
+    "word": "De[sign]",
+    "phonetic": "/dɪˈzaɪn/",
+    "pos": "(v.)",
+    "meaning": "thiết kế"
+  },
+  {
+    "lesson": 1,
+    "word": "Dutch",
+    "phonetic": "/dʌtʃ/",
+    "pos": "(adj.)",
+    "meaning": "thuộc về Hà Lan"
+  },
+  {
+    "lesson": 1,
+    "word": "Ea[ster]",
+    "phonetic": "/ˈiː.stər/",
+    "pos": "(n.)",
+    "meaning": "Lễ Phục sinh"
+  },
+  {
+    "lesson": 1,
+    "word": "Ex[hi]bi[tion]",
+    "phonetic": "/ˌek.sɪˈbɪ.ʃən/",
+    "pos": "(n.)",
+    "meaning": "cuộc triển lãm"
+  },
+  {
+    "lesson": 1,
+    "word": "Feast",
+    "phonetic": "/fiːst/",
+    "pos": "(n.)",
+    "meaning": "bữa tiệc lớn",
+    "subItems": [
+      {
+        "word": "Have a feast",
+        "phonetic": "/hæv ə fiːst/",
+        "pos": "(v. phr.)",
+        "meaning": "dùng một bữa tiệc lớn"
+      }
+    ]
+  },
+  {
+    "lesson": 1,
+    "word": "Fea[tu]re",
+    "phonetic": "/ˈfiː.tʃər/",
+    "pos": "(n.)",
+    "meaning": "đặc điểm, nét đặc trưng"
+  },
+  {
+    "lesson": 1,
+    "word": "Fes[ti]ve",
+    "phonetic": "/ˈfe.stɪv/",
+    "pos": "(adj.)",
+    "meaning": "thuộc về lễ hội",
+    "subItems": [
+      {
+        "word": "Fes[ti]vity",
+        "phonetic": "/feˈstɪ.və.ti/",
+        "pos": "(n.)",
+        "meaning": "hoạt động lễ hội, sự vui mừng"
+      }
+    ]
+  },
+  {
+    "lesson": 1,
+    "word": "Fi[re]works dis[play]",
+    "phonetic": "/ˈfaɪə.wɜːks dɪˈspleɪ/",
+    "pos": "(n. phr.)",
+    "meaning": "màn trình diễn pháo hoa"
+  },
+  {
+    "lesson": 1,
+    "word": "Folk [dance]",
+    "phonetic": "/fəʊk dɑːns/",
+    "pos": "(n. phr.)",
+    "meaning": "điệu múa dân gian"
+  },
+  {
+    "lesson": 1,
+    "word": "From...until",
+    "phonetic": "/frɒm... ənˈtɪl/",
+    "pos": "(prep. phr.)",
+    "meaning": "từ... cho đến"
+  },
+  {
+    "lesson": 1,
+    "word": "[Ga]ther",
+    "phonetic": "/ˈɡæ.ðər/",
+    "pos": "(v.)",
+    "meaning": "tụ họp, tập trung"
+  },
+  {
+    "lesson": 1,
+    "word": "Gin[ger]bread",
+    "phonetic": "/ˈdʒɪn.dʒə.bred/",
+    "pos": "(n.)",
+    "meaning": "bánh gừng",
+    "subItems": [
+      {
+        "word": "Gin[ger]bread coo[kies]",
+        "phonetic": "/ˈdʒɪn.dʒə.bred ˈkʊ.kiz/",
+        "pos": "(n. phr.)",
+        "meaning": "bánh quy gừng"
+      }
+    ]
+  },
+  {
+    "lesson": 1,
+    "word": "Gra[du]ate from",
+    "phonetic": "/ˈɡræ.dʒu.eɪt frɒm/",
+    "pos": "(v. phr.)",
+    "meaning": "tốt nghiệp từ"
+  },
+  {
+    "lesson": 1,
+    "word": "Hal[lo]ween",
+    "phonetic": "/ˌhæ.ləʊˈiːn/",
+    "pos": "(n.)",
+    "meaning": "Lễ hội Halloween"
+  },
+  {
+    "lesson": 1,
+    "word": "High school",
+    "phonetic": "/ˈhaɪ skuːl/",
+    "pos": "(n. phr.)",
+    "meaning": "trường trung học phổ thông"
+  },
+  {
+    "lesson": 1,
+    "word": "Hunt",
+    "phonetic": "/hʌnt/",
+    "pos": "(n.)",
+    "meaning": "cuộc đi săn",
+    "subItems": [
+      {
+        "word": "Egg hunt",
+        "phonetic": "/eɡ hʌnt/",
+        "pos": "(n. phr.)",
+        "meaning": "trò chơi săn trứng"
+      }
+    ]
+  },
+  {
+    "lesson": 1,
+    "word": "I[ma]ge",
+    "phonetic": "/ˈɪ.mɪdʒ/",
+    "pos": "(n.)",
+    "meaning": "hình ảnh"
+  },
+  {
+    "lesson": 1,
+    "word": "Netherlands",
+    "phonetic": "/ˈne.ðə.ləndz/",
+    "pos": "(n.)",
+    "meaning": "nước Hà Lan"
+  },
+  {
+    "lesson": 1,
+    "word": "New Year's [Eve]",
+    "phonetic": "/ˌnjuː jɪəz ˈiːv/",
+    "pos": "(n. phr.)",
+    "meaning": "đêm Giao thừa",
+    "subItems": [
+      {
+        "word": "On New Year's Eve",
+        "phonetic": "/ɒn ˌnjuː jɪəz ˈiːv/",
+        "pos": "(prep. phr.)",
+        "meaning": "vào đêm Giao thừa"
+      }
+    ]
+  },
+  {
+    "lesson": 1,
+    "word": "Oc[ca]sion",
+    "phonetic": "/əˈkeɪ.ʒən/",
+    "pos": "(n.)",
+    "meaning": "dịp"
+  },
+  {
+    "lesson": 1,
+    "word": "Or[ga]nize = or[ga]nise",
+    "phonetic": "/ˈɔː.ɡə.naɪz/",
+    "pos": "(v.)",
+    "meaning": "tổ chức"
+  },
+  {
+    "lesson": 1,
+    "word": "Pa[ra]de",
+    "phonetic": "/pəˈreɪd/",
+    "pos": "(v., n.)",
+    "meaning": "diễu hành, cuộc diễu hành"
+  },
+  {
+    "lesson": 1,
+    "word": "Per[form]",
+    "phonetic": "/pəˈfɔːm/",
+    "pos": "(v.)",
+    "meaning": "biểu diễn",
+    "subItems": [
+      {
+        "word": "Per[for]mance",
+        "phonetic": "/pəˈfɔː.məns/",
+        "pos": "(n.)",
+        "meaning": "buổi biểu diễn, màn trình diễn"
+      }
+    ]
+  },
+  {
+    "lesson": 1,
+    "word": "Pos[ter]",
+    "phonetic": "/ˈpəʊ.stər/",
+    "pos": "(n.)",
+    "meaning": "áp phích"
+  },
+  {
+    "lesson": 1,
+    "word": "Pre[sent]",
+    "phonetic": "/prɪˈzent/",
+    "pos": "(v.)",
+    "meaning": "trình bày, trao tặng"
+  },
+  {
+    "lesson": 1,
+    "word": "Pump[kin]",
+    "phonetic": "/ˈpʌmp.kɪn/",
+    "pos": "(n.)",
+    "meaning": "quả bí ngô"
+  },
+  {
+    "lesson": 1,
+    "word": "Sam[ba] Festival",
+    "phonetic": "/ˈsæm.bə ˈfe.stɪ.vəl/",
+    "pos": "(n. phr.)",
+    "meaning": "Lễ hội Samba"
+  },
+  {
+    "lesson": 1,
+    "word": "Spe[cial]",
+    "phonetic": "/ˈspe.ʃəl/",
+    "pos": "(adj.)",
+    "meaning": "đặc biệt",
+    "subItems": [
+      {
+        "word": "Spe[cial] food",
+        "phonetic": "/ˈspe.ʃəl fuːd/",
+        "pos": "(n. phr.)",
+        "meaning": "món ăn đặc biệt"
+      }
+    ]
+  },
+  {
+    "lesson": 1,
+    "word": "[Sta]ge",
+    "phonetic": "/steɪdʒ/",
+    "pos": "(n.)",
+    "meaning": "sân khấu"
+  },
+  {
+    "lesson": 1,
+    "word": "Sym[bol]",
+    "phonetic": "/ˈsɪm.bəl/",
+    "pos": "(n.)",
+    "meaning": "biểu tượng"
+  },
+  {
+    "lesson": 1,
+    "word": "Take [place] = hap[pen]",
+    "phonetic": "/teɪk pleɪs/ = /ˈhæ.pən/",
+    "pos": "(v.)",
+    "meaning": "diễn ra, xảy ra"
+  },
+  {
+    "lesson": 1,
+    "word": "Thanks[gi]ving",
+    "phonetic": "/ˌθæŋksˈɡɪ.vɪŋ/",
+    "pos": "(n.)",
+    "meaning": "Lễ Tạ ơn"
+  },
+  {
+    "lesson": 1,
+    "word": "Throw",
+    "phonetic": "/θrəʊ/",
+    "pos": "(v.)",
+    "meaning": "ném"
+  },
+  {
+    "lesson": 1,
+    "word": "To[ma]to",
+    "phonetic": "/təˈmɑː.təʊ/",
+    "pos": "(n.)",
+    "meaning": "quả cà chua"
+  },
+  {
+    "lesson": 1,
+    "word": "Tra[di]tion",
+    "phonetic": "/trəˈdɪ.ʃən/",
+    "pos": "(n.)",
+    "meaning": "truyền thống",
+    "subItems": [
+      {
+        "word": "Tra[di]tional",
+        "phonetic": "/trəˈdɪ.ʃə.nəl/",
+        "pos": "(adj.)",
+        "meaning": "thuộc về truyền thống"
+      }
+    ]
+  },
+  {
+    "lesson": 1,
+    "word": "Trick-or-[trea]ting",
+    "phonetic": "/ˌtrɪk.ɔːˈtriː.tɪŋ/",
+    "pos": "(n.)",
+    "meaning": "trò chơi cho kẹo hay bị ghẹo"
+  },
+  {
+    "lesson": 1,
+    "word": "Tu[lip] Fes[ti]val",
+    "phonetic": "/ˈtjuː.lɪp ˈfe.stɪ.vəl/",
+    "pos": "(n. phr.)",
+    "meaning": "Lễ hội hoa Tulip"
+  }
+]
